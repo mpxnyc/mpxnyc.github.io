@@ -1,16 +1,25 @@
-#### Homogeneity 1: Homogeneous random network interference
+#### Homogeneous random network interference
 
-We assume that the [exposure mapping](#def-exposure-mapping) for each variable in the structural part of the model is [separable](#def-separability) and its component functions are [positionally invariant](#def-positional-invariance) and [bounded](#def-boundedness) with respect to $\mathbf{\Psi}_{s}$.
+We assume [homogeneous random network interference](#def-homogenous-random-network-interference) ([-@def-homogenous-random-network-interference]). Each structural equation depends on other units' variables only through their network values in the random [network graph](#def-graph) $\mathbf \Psi$,
 
 $$
 \begin{aligned}
-\text{Structural } (\mathbb{R}^n) \\
-&  \mathbf R_{s}                   & &= f_{\mathbf R_s}(\mathbf U_{\mathbf R_{s}},  \mathbf g_{VR}(\mathbf{V}_{s-1}, \mathbf{\Psi}_{s-1}) ) \\
-&  \mathbf T_{s}                   & &= f_{\mathbf T_s}(\mathbf U_{\mathbf T_{s}}, \mathbf R_{s})                                 \\
-&  \mathbf M_{s}                  & &=     f_{\mathbf M_s} (\mathbf U_{\mathbf M_{s}} , \mathbf V_{s-1},   \mathbf M_{s-1}, \mathbf g_{TM}(\mathbf{T}_{s}, \mathbf{\Psi}_{s}))       \\
-&  \mathbf V_{s}                  & &=     f_{\mathbf V_s}(\mathbf U_{\mathbf V_{s}}, \mathbf M_{s}, \mathbf V_{s-1})                                                \\
-\text{Relational } (\mathbb{R}^{n\times n}) \\
-&  \mathbf{\Psi}_{s}   & &= F_{\mathbf{\Psi_s}}(\mathbf U_{\mathbf{\Psi}_{s}}, \mathbf{V}_{s-1}, \mathbf{\Psi}_{s-1})  \\
+&  f_{\mathbf R_s}    & &\text{depends only on network values in} &  \mathbf{\Psi}_{s-1}\\
+&  f_{\mathbf M_s}      & &\text{depends only on network values in} &  \mathbf{\Psi}_{s}\\
+\end{aligned}
+$$
+
+and its [exposure mapping](#def-exposure-mapping) is [separable](#def-separability), with component functions that are [positionally invariant](#def-positional-invariance) and [bounded](#def-boundedness) with respect to that graph, with the same summary functions for every realization of it.
+
+$$
+\begin{aligned}
+& \mathrlap{\text{Structural }\ (\mathbb{R}^n)} \\
+\mathbf R_{s} &= f_{\mathbf R_s}(\mathbf U_{\mathbf R_{s}},  \mathbf g_{VR}(\mathbf{V}_{s-1}, \mathbf{\Psi}_{s-1}) ) \\
+\mathbf T_{s} &= f_{\mathbf T_s}(\mathbf U_{\mathbf T_{s}}, \mathbf R_{s})                                 \\
+\mathbf M_{s} &= f_{\mathbf M_s} (\mathbf U_{\mathbf M_{s}} , \mathbf V_{s-1},   \mathbf M_{s-1}, \mathbf g_{TM}(\mathbf{T}_{s}, \mathbf{\Psi}_{s}))       \\
+\mathbf V_{s} &= f_{\mathbf V_s}(\mathbf U_{\mathbf V_{s}}, \mathbf M_{s}, \mathbf V_{s-1})                                                \\
+& \mathrlap{\text{Relational }\ (\mathbb{R}^{n\times n})} \\
+\mathbf{\Psi}_{s} &= F_{\mathbf{\Psi_s}}(\mathbf U_{\mathbf{\Psi}_{s}}, \mathbf{V}_{s-1}, \mathbf{\Psi}_{s-1})  \\
 \end{aligned}
 $$ {#eq-homogenous-random-network-interference}
 

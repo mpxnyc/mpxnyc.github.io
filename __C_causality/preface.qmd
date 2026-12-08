@@ -23,7 +23,7 @@ For example, consider a hypothetical intervention where every person in the Unit
 
 A strong assumption made often by practitioners of classic causal inference is that of **independence** between observational units or groups of observational units. This assumption simplifies the mathematics involved in estimating quantities from data, but it also has profound implications for how we think about the causal process under study.
 
-In our opening example, the independence assumption holds that one person’s access to healthcare does not affect any other person’s diabetes status. It would imply that the diabetes status for a married man who does not know how to cook would not be affected by improvements in health literacy experienced by his wife who shops and cooks for the household. This assumption runs counter to our intuitions about social life. Humans are deeply networked—our lives are defined by our relationships with one another.
+In our opening example, independence would hold that one person’s access to healthcare does not affect any other person’s diabetes status. It would imply, for instance, that the diabetes status of someone who does not cook is unaffected by improvements in the health literacy of the partner who shops and cooks for their household. This assumption runs counter to our intuitions about social life. Humans are deeply networked—our lives are defined by our relationships with one another.
 
 
 
@@ -36,14 +36,14 @@ Accompanying the independence assumption are implicit or explicit assumptions ab
 - two experiments called *“coin toss at time 1”* and *“coin toss at time 2”* and repeating each experiment twice  
 - four experiments called *“coin toss by Thabo at time 1”*, *“coin toss by Thabo at time 2”*, *“coin toss by Tumi at time 1”*, and *“coin toss by Tumi at time 2”* and not repeating any of them.
 
-The choice among these interpretations turns on the experimenter’s prior beliefs: Does the likelihood of a head or tail change over time? Does it change based on who tosses the coin? Such considerations are routine in statistical modeling of longitudinal data. A question researchers do not often ask, however, is whether one person’s coin toss affects another’s.
+The choice among these interpretations turns on the experimenter’s prior beliefs: Does the probability of a head change over time? Does it change based on who tosses the coin? Such considerations are routine in statistical modeling of longitudinal data. A question researchers do not often ask, however, is whether one person’s coin toss affects another’s.
 
 
 #### Interdependence {.unnumbered}
 
 Now consider the experiment *“Thabo tosses a coin, then Tumi tosses the coin, then Thabo tosses the coin again, then Tumi tosses the coin again.”* Whereas in the above listing we implicitly assumed that each coin toss was self-contained, this sequence accommodates the possibility that the outcomes of Thabo and Tumi’s coin tosses might be causally related.
 
-We can quantitatively assess this possibility by repeating the sequence many times and computing the correlation coefficient between the outcomes of Thabo and Tumi’s tosses. Without explicitly structuring the experiment as a sequence, we have no framework for asking whether their tosses are related.
+We can look for evidence of this possibility by repeating the sequence many times and estimating the dependence between Thabo’s and Tumi’s outcomes. Without explicitly structuring the experiment as a sequence, we have no framework for asking whether their tosses are related.
 
 In epidemiologic practice, the modeling decision to treat individuals or groups as independent is so well-entrenched that it is often presented as a necessary condition for doing valid causal research. Yet with humans—unlike with coins—there is abundant evidence and experience demonstrating that *interdependence is the rule rather than the exception.*
 
@@ -51,7 +51,7 @@ In epidemiologic practice, the modeling decision to treat individuals or groups 
 
 #### Towards a causal inference of dependent happenings {.unnumbered}
 
-Our goal in this appendix and project is to offer ideas and tools for causal inference that allow researchers to *learn from interdependence rather than avoid it* in pursuit of clear causal reasoning. We can have both clarity and an understanding enriched by the analysis of dependent happenings.
+Our goal in this appendix and project is to offer ideas and tools for causal inference that allow researchers to *learn from interdependence rather than avoid it* in pursuit of clear causal reasoning. We can have both clarity and an understanding enriched by the analysis of dependent happenings [@halloran2016].
 
 In crude terms, our approach involves moving to a framework where, as a rule, we consider Thabo and Tumi’s coin tosses **one experiment**. Rather than define a scalar random variable to represent a measure made on $n$ individuals, we define a **vector-valued random variable** of length $n$ and assume that some of its entries are correlated as a result of being part of the same causal structure.
 
@@ -62,8 +62,8 @@ Regarding the second: SSNAC advocates a shift in perspective.
 
 We re-frame the task of statistical inference from that of learning from a growing collection of identically distributed random vectors to that of learning from a growing random vector whose entries are related through a causal structure. In that causal structure, we distinguish between causal relationships that play out *within* observational units (“structural”) from those that play out *across* them (“relational”), making homogeneity assumptions about each.
 
-We avail ourselves of asymptotic theory by making the assumption of **no contagion** between observational units—a weaker version of the independence assumption. These assumptions allow our estimates to benefit from having more observational units, even if they collectively contribute to one realization of the statistical model.
+We avail ourselves of asymptotic theory by making the assumption of **no contagion** between observational units—a weaker version of the independence assumption—together with assumptions of homogeneity. These assumptions allow our estimates to benefit from having more observational units, even if they collectively contribute to one realization of the statistical model.
 
-In the sections that follow, we describe classic causal inference, social network analysis with causal interpretation, and the SSNAC framework, each time discussing their assumptions, causal model, and causal estimands and illustrating a causal identification strategy. Finally, we describe the main analysis of the report, which applies the SSNAC framework to RESPND-MI data.
+In the sections that follow, we describe classic causal inference, social network analysis with causal interpretation, and the SSNAC framework, each time discussing their assumptions, causal model, and causal estimands and illustrating a causal identification strategy. We then state general identification and estimation results for the network models. Finally, we describe the main analysis of the report, which applies the SSNAC framework to RESPND-MI data. SSNAC is the framework that includes all five models: the FFRCISTG, the NFFRCISTG, the RNFFRCISTG, the BRNFFRCISTG and the DBRNFFRCISTG.
 
 

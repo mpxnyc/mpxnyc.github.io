@@ -1,15 +1,15 @@
 $$
 \begin{aligned}
-&   R_{0j}                   & &= f_{ R_0}( U_{ R_{0j}}) \\
-&   T_{0j}                   & &= f_{ T_0}( U_{ T_{0j}})  \\
-&   R_{sj}                   & &= f_{ R}( U_{ R_{sj}},   g_{VR}(\mathbf{V}_{s-1}, {[\mathbf \Psi^T_s]}_{j}) ) \\
-&   T_{sj}                   & &= f_{ T}( U_{ T_{sj}},  R_{sj})                                 \\
-&   M_{0i}                  & &=     f_{ M_0} ( U_{ M_{0i}})       \\
-&   V_{0i}                  & &=     f_{ V_0}( U_{ V_{0i}})  \\
-&   M_{si}                  & &=     f_{ M} ( U_{ M_{si}} ,  V_{s-1,i},    M_{s-1, i},  g_{TM}(\mathbf{T}_{s}, {\Psi}_{si}))       \\
-&   V_{si}                  & &=     f_{ V}( U_{ V_{si}},  M_{si},  V_{s-1, i})                                                \\
-&  {\Psi}_{0i}   & &= f_{{\mathbf \Psi_0}}(\mathbf U_{{\Psi}_{0i}})  \\
-&  {\Psi}_{si}   & &= f_{{\mathbf \Psi}}(\mathbf U_{{\Psi}_{si}}, \mathbf{V}_{s-1}, \mathbf{\Psi}_{s-1})  \\
+R_{0j} &= f_{R_0}(U_{R_{0j}}) \\
+T_{0j} &= f_{T_0}(U_{T_{0j}}) \\
+R_{sj} &= f_{R}\big(U_{R_{sj}},\ g_{VR}(\mathbf{V}_{s-1}, \Psi_{s-1,\cdot j})\big) \\
+T_{sj} &= f_{T}(U_{T_{sj}}, R_{sj}) \\
+M_{0i} &= f_{M_0}(U_{M_{0i}}) \\
+V_{0i} &= f_{V_0}(U_{V_{0i}}) \\
+M_{si} &= f_{M}\big(U_{M_{si}},\ V_{s-1,i},\ M_{s-1,i},\ g_{TM}(\mathbf{T}_{s}, \Psi_{si\cdot})\big) \\
+V_{si} &= f_{V}(U_{V_{si}}, M_{si}, V_{s-1,i}) \\
+\Psi_{0i\cdot} &= F_{\Psi_0}(U_{\Psi_{0i\cdot}}) \\
+\Psi_{si\cdot} &= F_{\Psi}(U_{\Psi_{si\cdot}}, c_{si}, r_{si})
 \end{aligned}
 $$ {#eq-placeintervention-dang}
 

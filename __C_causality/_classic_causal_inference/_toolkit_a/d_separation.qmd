@@ -5,7 +5,7 @@
 
 D-separation is a set of rules for translating DAGs into conditional independence statements. A pair of nodes is d-separated if all the paths linking them are closed or if there is no path that links them. A pair of nodes is conditionally d-separated if all the paths linking them are closed after conditioning on some set of nodes.
 
-A **path** is a sequence of nodes that starts with an origin node and ends with a terminal node. Consecutive entries in the sequence are connected by an edge in the DAG, pointing in either direction, and no node appears twice. A path of length one is open by definition. A path of length two or more is open if all its triangles are open.
+A **path** is a sequence of nodes that starts with an origin node and ends with a terminal node. Consecutive entries in the sequence are connected by an edge in the DAG, pointing in either direction, and no node appears twice. A path with a single edge is open by definition. A longer path is open if all its triangles are open.
 
 A **triangle** is a sub-sequence of a path which contains three consecutive nodes from the path. A canonical triangle is one in which we do not condition on the apex node. A conditional triangle is one in which we do condition.
 

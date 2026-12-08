@@ -1,15 +1,23 @@
 ::: {#def-bipartite-npsem-ie .theorem}
-## Bipartite random network NPSEM \[BRNNPSEM\]
+## Bipartite random network NPSEM [BRNNPSEM]
 
-An [RNNPSEM](#def-npsem-ne) that represents a causal system with two classes of [observational unit](#def-observational-unit), $\mathcal P$ and $\mathcal Q$, for example people and places, and edges only between classes: its structural equations fall into two groups, one for each class, and its graph generators produce bipartite graphs:
-
-$$
-\psi(i,j) > 0 \;\Rightarrow\; i \text{ and } j \text{ are in distinct classes}.
-$$
-
-For each graph generator, the [network weights](#def-graph) of a unit $i \in \mathcal P$ form a vector, $\boldsymbol\Psi_i = [\,\psi(i,j)\,]_{j \in \mathcal Q} \in \mathbb R^{|\mathcal Q|}$, taken as a single variable belonging to its [observational unit](#def-observational-unit), so that its equation is a structural equation of unit $i$: the relational equations of the BRNNPSEM become structural equations of the units in $\mathcal P$.
+An RNNPSEM that represents a causal system with two classes of observational unit, $\mathcal{P}$ and $\mathcal{Q}$, for example people and places, and edges only between classes: its structural equations fall into two groups, one for each class, and its graph generators produce bipartite graphs, each tie joining a unit of $\mathcal{P}$ and a unit of $\mathcal{Q}$ and recorded once, in the row of the unit of $\mathcal{P}$:
 
 $$
-\boldsymbol\Psi_i \in \mathscr{O}_i, \qquad \mathbf V = \bigcup_{i \in \mathcal N} \mathscr{O}_i.
+\psi_t(i,l)>0\Rightarrow i\in\mathcal{P},\ l\in\mathcal{Q}.
 $$
+
+The adjacency matrix is therefore determined by the rows of the units in $\mathcal{P}$. A unit $i\in\mathcal{P}$ has a row, its ties to the units of $\mathcal{Q}$, and a unit $l\in\mathcal{Q}$ has a column, its ties to the units of $\mathcal{P}$:
+
+$$
+\boldsymbol{\Psi}_{ti\cdot}=[\psi_t(i,l)]_{l\in\mathcal{Q}}\in\mathbb{R}^{|\mathcal{Q}|},\qquad \boldsymbol{\Psi}_{t\cdot l}=[\psi_t(i,l)]_{i\in\mathcal{P}}\in\mathbb{R}^{|\mathcal{P}|}.
+$$
+
+In the neighborhoods and exposure mappings ([-@def-graph]–[-@def-positional-invariance], [-@def-homogenous-random-network-interference]), a unit of $\mathcal{P}$ takes its neighborhood and network weights from its row, and a unit of $\mathcal{Q}$ from its column. Each row is taken as a single variable belonging to its observational unit, so that its equation is a structural equation of unit $i$: the relational equations of the BRNNPSEM become structural equations of the units in $\mathcal{P}$:
+
+$$
+\boldsymbol{\Psi}_{ti\cdot}\in\mathscr{O}_i,\qquad \mathbf{V}=\bigcup_{i\in\mathcal{N}}\mathscr{O}_i.
+$$
+
+A column is made of entries of rows, and is not a separate variable. As a variable of unit $i$, the row is subject to equivalence ([-@def-equivalence]), no contagion ([-@def-no-spillover]), identical structural distributions ([-@def-identical-distributions]) and single-world independence ([-@def-single-world]). Homogeneous random network interference ([-@def-homogenous-random-network-interference]) continues to restrict only the equations of the covariates, as it did when the row’s entries were relational variables; how a row depends on the rest of the system is restricted instead by homogeneous local row formation ([-@def-local-row-formation]) or homogeneous local tie formation ([-@def-local-tie-formation]).
 :::
