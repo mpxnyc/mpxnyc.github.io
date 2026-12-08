@@ -1,3 +1,3 @@
 ### Estimation
 
-We simulated the intervention outlined above using RESPND-MI data by calculating the $G^{s}(N, \psi_s)$ where $s$ ranges from $1$ to the total number of community districts. We measured the uncertainty of our estimates by re-sampling study participants with replacement.
+We simulated the intervention outlined above using RESPND-MI data by calculating the $G^{s}(N, \psi_s)$ where $s$ ranges from $1$ to the total number of community districts. We measured the uncertainty of the coverage estimates by re-sampling study participants with replacement. Each strategy chooses its districts from the same data on which coverage is then computed, so the computed coverage overstates what the chosen plan would achieve.

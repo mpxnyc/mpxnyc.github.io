@@ -7,7 +7,7 @@ targets::tar_source("../R_functions")
 #| fig-width: 6.5
 #| fig-align: center
 #| label: fig-independence-dag
-#| fig-cap: "Causal DAG with no interference or spillover"
+#| fig-cap: "Causal DAG with no interference or contagion"
 
 make_dag("independence") |> 
   plot_swig(node_radius = 0.2) + 

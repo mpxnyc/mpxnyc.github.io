@@ -1,10 +1,10 @@
 
 ##### Note on boundedness {.unnumbered}
 
-The assumption of **boundedness** can obtain in three different ways. It could be as a result of restrictions on the structure of the graph. For example, if the only relationships of interest between individual participants were marriages, each node would have a degree of either 0 or 1, meaning the count of alters with $X_{tj} = 1, j \in \mathscr{N}_i$ is either zero or one.
+The assumption of **boundedness** can obtain in three different ways. It could be as a result of restrictions on the structure of the graph. For example, if the only relationships of interest between individual participants were marriages, each node would have a degree of either 0 or 1, meaning the count of alters with $X_{tj} = 1, j \in \mathcal{N}_i$ is either zero or one.
 
-It might obtain via restrictions on the value of $\mathbf{X}$ itself. It might be the case, for instance, that the count of $i$'s for which $X_{ti}=1$ is very low so that on average, the count of alters for which $X_{tj} = 1, j \in N_i$ will also be low.
+It might also hold approximately through restrictions on the values of $\mathbf{X}$ itself. If $X_{ti}=1$ for very few units, the count of neighbors with $X_{tj}=1$, $j\in\mathcal{N}_i$, rarely exceeds a small number, and the component function can be capped there with little loss. Strictly, this is an approximation: boundedness is a property of the function, not of the data.
 
-Finally, boundedness could obtain as a result of the functional form of $g$ itself. This might happen if $g$ models a network exposure which has a ceiling effect in its dose-response curve with the outcome of interest. For example, if $X$ indicates ownership of a car, and $\mathscr{G}$ encodes close friendships, $g$ would be a component function which tells us how each additional friend who has a car shifts the outcome of interest. For most health applications, its likely that beyond some number of friends who have a car, an additional friend who gets a car will not change the outcome.
+Finally, boundedness could obtain as a result of the functional form of $g$ itself. This might happen if $g$ models a network exposure which has a ceiling effect in its dose-response curve with the outcome of interest. For example, if $X$ indicates ownership of a car, and $\mathcal{G}$ encodes close friendships, $g$ might count the friends who own a car, capped at the number beyond which another friend’s car no longer changes the outcome.
 
 

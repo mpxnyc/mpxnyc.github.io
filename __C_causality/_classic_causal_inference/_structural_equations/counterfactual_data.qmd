@@ -2,7 +2,7 @@
 
 We define counterfactual outcomes $Y_1^{(a_1)}$, $Y_2^{(a_2)}$, and $Y_3^{(a_3)}$ which represent the level of job opportunities, *Persons 1*, *2*, and *3*, would have if we set their dress to level $a_1$, $a_2$, and $a_3$, respectively. Then the model for counterfactual variables is given by @eq-independence-swig.
 
-It is represented using the SWIG pictured in @fig-independence-swig. A SWIG represents a structural equation model where some of the equations are superseded by the value assigned by the experimenter. For so-called “treatment variables,” the diagram separates the value of the variable as it would have been observed with no intervention ($A_i$) from the value that as it will be used in subsequent equations ($a_i$) as a result of the experimenter's intervention.
+It is represented using the SWIG pictured in @fig-independence-swig. A SWIG represents a structural equation model where some of the equations are superseded by the value assigned by the experimenter. For so-called “treatment variables,” the diagram separates the value of the variable as it would have been observed with no intervention ($A_i$) from the value that will be used in subsequent equations ($a_i$) as a result of the experimenter's intervention.
 
 Note that because of the assumption of no interference and no contagion, each counterfactual outcome is a function only of the treatment value of the same individual.
 

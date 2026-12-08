@@ -9,6 +9,6 @@ We are interested in whether changing how formally someone dresses would change 
 
 $$
 \begin{aligned}
-E \left[ \frac{1}{n} \sum_i Y_i^{(a=1)} - Y_i^{(a=0)} \right]
+E \left[ \frac{1}{n} \sum_i \big(Y_i^{(a=1)} - Y_i^{(a=0)}\big) \right]
 \end{aligned}
 $$
