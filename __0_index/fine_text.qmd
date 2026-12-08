@@ -3,7 +3,7 @@
 
 **CONTACT** Keletso Makofane (keletso\@controlf.info). Nicholas Diamond (nick\@controlf.info). [Ctrl+F](https://www.controlf.info){target="_blank"}.
 
-**SUGGESTED CITATION** Makofane, K., Diamond, N., Barnes-Balenciaga, J., Lett, E., Mayer, K., Tran, N. (2025). *Community and connection: A study on social connection among LGBTQ+ New Yorkers*. Ctrl+F on behalf of RESPND-MI. New York City. Available: https://mpxresponse.org
+**SUGGESTED CITATION** *Main report:* Makofane, K., Diamond, N., Barnes-Balenciaga, J., Lett, E., Mayer, K., Tran, N. (2025). Main report. In K. Makofane (Ed.), *Community and connection: A study on social connection among LGBTQ+ New Yorkers*. Ctrl+F on behalf of RESPND-MI. New York City. Available: https://mpxresponse.org. *Full volume, including the appendices:* Makofane, K. (Ed.). (2026). *Community and connection: A study on social connection among LGBTQ+ New Yorkers*. Ctrl+F on behalf of RESPND-MI. New York City. https://doi.org/10.5281/zenodo.24263493. *An appendix:* cite its author, title and version date, in K. Makofane (Ed.), with the version DOI given in that appendix.
 
 **ACKNOWLEDGEMENTS** We thank PrEP4All for generous administrative support; our individual donors; Kenneth Mayer, Eric Tchetgen Tchetgen, and John Diamond for creating the conditions for this work; members of the RESPND-MI Community Forum and Reference Group for suggestions from fundraising to study design; and the LGBTQ+ people who gave time and care in crisis. We dedicate this work to those who responded—and those who will respond next.
 :::

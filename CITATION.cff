@@ -1,5 +1,10 @@
 cff-version: 1.2.0
-message: "To cite a statement in a particular version of the report or an appendix, cite the version DOI on Zenodo together with the appendix and its version date."
+message: >-
+  This volume is edited by Keletso Makofane. The main report is co-authored by
+  Makofane, Diamond, Barnes-Balenciaga, Lett, Mayer and Tran; cite it as a
+  chapter of the volume (see references). The appendices are written by
+  Keletso Makofane; to cite a statement in a particular version of an appendix,
+  cite the appendix, its version date and its version DOI on Zenodo.
 type: software
 title: "Community and connection: A study on social connection among LGBTQ+ New Yorkers (MPX NYC report)"
 authors:
@@ -13,14 +18,43 @@ url: "https://mpxresponse.org"
 repository-code: "https://github.com/mpxnyc/mpxnyc.github.io"
 date-released: 2026-11-19
 preferred-citation:
-  type: report
+  type: edited-work
   title: "Community and connection: A study on social connection among LGBTQ+ New Yorkers"
   authors:
     - family-names: Makofane
       given-names: Keletso
       orcid: "https://orcid.org/0000-0001-8493-4238"
-  institution:
-    name: Ctrl+F
+  editors:
+    - family-names: Makofane
+      given-names: Keletso
+      orcid: "https://orcid.org/0000-0001-8493-4238"
+  publisher:
+    name: "Ctrl+F on behalf of RESPND-MI"
   url: "https://mpxresponse.org"
   doi: "10.5281/zenodo.24263493"
   year: 2026
+references:
+  - type: report
+    title: "Main report"
+    collection-title: "Community and connection: A study on social connection among LGBTQ+ New Yorkers"
+    collection-type: edited-work
+    authors:
+      - family-names: Makofane
+        given-names: Keletso
+      - family-names: Diamond
+        given-names: Nicholas
+      - family-names: Barnes-Balenciaga
+        given-names: Jennifer
+      - family-names: Lett
+        given-names: Elle
+      - family-names: Mayer
+        given-names: Kenneth
+      - family-names: Tran
+        given-names: Nguyen
+    editors:
+      - family-names: Makofane
+        given-names: Keletso
+    institution:
+      name: "Ctrl+F on behalf of RESPND-MI"
+    url: "https://mpxresponse.org"
+    year: 2025
