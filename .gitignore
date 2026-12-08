@@ -5,3 +5,5 @@
 /.quarto/
 _presentations/2025-06-05-SER-SSNAC.pdf
 /targets/_targets
+
+**/*.quarto_ipynb
