@@ -6,7 +6,6 @@ format:
     toc: false
 ---
 
-
 # Contents {#sec-contents}
 
 
@@ -16,7 +15,6 @@ format:
 
 {{< include __1_contents/at_a_glance.qmd >}}
 
-{{< include ___misc/banner_seminar.qmd >}}
 
 
 

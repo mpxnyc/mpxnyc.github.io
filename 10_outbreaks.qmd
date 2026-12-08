@@ -5,9 +5,7 @@
 ```{r}
 # Access custom defined functions
 targets::tar_source("R_functions")
-knitr::opts_chunk$set(cache = TRUE)
 ```
-
 
 
 ## {.unnumbered}
@@ -17,10 +15,9 @@ knitr::opts_chunk$set(cache = TRUE)
 We modeled how different vaccination strategies that target the most influential community districts could disrupt transmission. Two strategies were compared: a contact-neutralizing strategy, which sees districts affiliated with the highest numbers of unvaccinated people as high priority, and a movement-neutralizing strategy, which priorities districts most connected by movement across neighborhoods.
 
 
-
 ## Spatial efficiency
 
-@fig-hiimpact-communities-bar and @fig-hiimpact-communities-map show which community districts would need to be immunized to reach one-third and two-thirds of the study population under each strategy. Under the **contact-neutralizing strategy**, just five community districts—Hell’s Kitchen–Chelsea (MN04), Williamsburg–Greenpoint (BK01), Central Harlem North (MN10), Bedford-Stuyvesant West (BK03), and Astoria (QN01)—would together cover roughly 33 percent of participants.  
+@fig-hiimpact-communities-bar, @fig-hiimpact-communities-map-movement and @fig-hiimpact-communities-map-contact  show which community districts would need to be immunized to reach one-third and two-thirds of the study population under each strategy. Under the **contact-neutralizing strategy**, just five community districts—Hell’s Kitchen–Chelsea (MN04), Williamsburg–Greenpoint (BK01), Central Harlem North (MN10), Bedford-Stuyvesant West (BK03), and Astoria (QN01)—would together cover roughly 33 percent of participants.  
 
 
 {{< include ___figures/fig-hiimpact-communities-bar.qmd >}}
@@ -50,6 +47,5 @@ The movement-neutralizing strategy reduced overall network connectivity faster, 
 Together, these models illustrate that how a city moves matters as much as where people meet. In an interconnected urban network like New York, interventions focused solely on individual contact density may miss the spatial bridges that sustain outbreaks. On the other hand, focusing on spatial bridges may slow down the rate of vaccination. In our data, the benefit of quickly breaking up the network was lower than the benefit of quickly vaccinating people.  
 
 
-{{< include ___misc/banner_seminar.qmd >}}
 
 

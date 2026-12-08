@@ -1,29 +1,17 @@
+###  Age  {.unnumbered}
 
-### Age {.unnumbered}
+`r targets::tar_read(config_list)[[1]][["variables"]][["age"]][["question"]]`
 
 ::: {.panel-tabset}
-#### Show plot
+#### Overall
 
-```{r plot_bar_age}
-#| fig-height: 5
-#| fig-width: 4
-#| fig-align: center
-
-  make_table_freq1(age) |>
-    plot_bar() +
-    theme_mpxnyc_bar() +
-    scale_axis_mpxnyc() +
-    scale_fill_mpxnyc(name = "Age group") +
-    theme_mpxnyc_nomargin()
-```
-
-#### Show data
-
-```{r table_bar_age}
+{{< include ___figures/fig-bar-age.qmd >}}
 
 
-make_table_freq1(age) |>
-  draw_table_1("Age")
-```
+#### Stratified
+
+{{< include ___figures/fig-stratified-radar-age.qmd >}}
+
+
 
 :::

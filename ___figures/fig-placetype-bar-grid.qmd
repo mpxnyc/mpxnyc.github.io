@@ -1,11 +1,11 @@
 ```{r}
 #| fig-cap: MPX NYC contact venue type by distance from home and sexual contact
-#| label: fig-placetype-bar-grid
+#| label: fig-placetype-bar-grid0
 #| fig-width: 8
 #| fig-height: 10
 
 
-make_plotdata_placetype_bar_grid() |>
+targets::tar_read(plotdata_placetype_bar_grid) |>
   dplyr::mutate(proportion = abs(proportion)) |>
   plot_bar_stratified2() +
     ggplot2::coord_polar() +
@@ -22,11 +22,6 @@ make_plotdata_placetype_bar_grid() |>
       axis.text.x = ggplot2::element_blank(),
       strip.text.y.left = ggplot2::element_text(angle = 90)
       )
-
-  #theme_mpxnyc_bar_places(
-  #    plot.margin = ggplot2::unit(c(0,0,0,0), "cm"), 
-  #    panel.spacing = ggplot2::unit(0, "cm")
-  #    ) 
 
 
 

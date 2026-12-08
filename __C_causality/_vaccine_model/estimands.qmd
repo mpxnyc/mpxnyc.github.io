@@ -2,28 +2,32 @@
 
 ##### Spatial efficiency
 
-Intervention coverage for the $s^{th}$ community district to be immunized, is defined:
+The coverage added by immunizing the $s$th community district is the share of people newly vaccinated at step $s$:
 
 $$
-C_s^{(h)} = \frac{1}{|\mathscr{N}_p|}\sum_i V_{si}^{(h)} 
+C_s^{(h)} = \frac{1}{|\mathcal{P}|}\sum_{i\in\mathcal{P}}\big(V_{si}^{(h)}-V_{s-1,i}^{(h)}\big)
 $$
 
-The cumulative intervention coverage after immunizing $s$ community districts is therefore:
+The cumulative intervention coverage after immunizing $s$ community districts is therefore the share of people vaccinated by step $s$:
 
 $$ 
-\bar{C_s}^{(h)} = \sum_{v = 1}^s{C_v }^{(h)}
+\bar{C}_s^{(h)} = \sum_{v=1}^{s} C_v^{(h)} = \frac{1}{|\mathcal{P}|}\sum_{i\in\mathcal{P}} V_{si}^{(h)}
 $$
+
+For a fixed plan, the districts chosen in its first $s$ steps, coverage is a mean over people of a function of each person's own row, which each participant reports exactly. Under random sampling of people, the sample share estimates it.
 
 ##### Social network impact
 
-Define graph $G^{s}(N, \psi_s)$ such that:
+Define the graph $G^{s}=(\mathcal{P}\cup\mathcal{Q},\psi_s)$, the network with the ties of people vaccinated by step $s$ removed:
 
 $$
-\psi_s(i, j) = \psi(i, j) \times (1 -V_{(s-1), i})
+\psi_s(i,j)=\psi(i,j)\,\big(1-V_{si}^{(h)}\big)
 $$
 
-The cumulative social network impact of immunizing $s$ community districts is measured in terms of the size of the largest of the connected components $LCC_{(s)}$ of the $G^{s}(N, \psi_s)$ network as a proportion of the total number of participants.
+The cumulative social network impact of immunizing $s$ community districts is measured by the number of people in the largest connected component of $G^{s}$, $LCC_s$, as a proportion of all participants:
 
 $$
-\frac{LCC_s}{|N_p|}
+\frac{LCC_s}{|\mathcal{P}|}
 $$
+
+Unlike coverage, this share depends on the whole graph. A sample of people omits many of the people who link places, so its graph breaks apart faster than the full network would. The share describes the sample's graph; it does not estimate a population quantity.

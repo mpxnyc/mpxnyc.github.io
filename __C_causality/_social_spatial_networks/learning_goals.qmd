@@ -4,7 +4,7 @@
 
 - Use graph generators to represent arbitrary and random patterns of mutual influence among a group of observational units with two classes: people and places.
 
-- Apply the assumptions of BRNFFRCISTG to a causal model including graph generators.
+- Apply the assumptions of the BRNFFRCISTG and the DBRNFFRCISTG to a causal model including graph generators.
 
 
 :::

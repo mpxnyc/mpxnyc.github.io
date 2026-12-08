@@ -1,0 +1,27 @@
+\documentclass[border=4pt]{standalone}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{greytext}{RGB}{125,125,125}
+\newcommand{\bpsi}{\boldsymbol{\psi}}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,>={Stealth[length=2mm]},every node/.style={inner sep=2pt}]
+\node (p1) at (0,2.9) {$\bpsi_1$};
+\node (p2) at (6,2.9) {$\bpsi_2$};
+\node (x1i) at (0,1.1) {$X_{1i}$};
+\node (x1j) at (0,0) {$X_{1j}$};
+\node[text=greytext] (g1i) at (3,1.1) {\small$g_{1i}$};
+\node[text=greytext] (g1j) at (3,0) {\small$g_{1j}$};
+\node (x2i) at (6,1.1) {$X_{2i}$};
+\node (x2j) at (6,0) {$X_{2j}$};
+\draw[->] (p1) -- (p2);
+\draw[->,dashed,greytext] (p1) -- (g1i);
+\draw[->,dashed,greytext] (p1) -- (g1j);
+\draw[->,dashed,greytext] (x1i) -- (g1j);
+\draw[->,dashed,greytext] (x1j) -- (g1i);
+\draw[->] (g1i) -- (x2i);
+\draw[->] (g1j) -- (x2j);
+\draw[->] (x1i) to[out=22,in=158] (x2i);
+\draw[->] (x1j) to[out=-30,in=-150] (x2j);
+\end{tikzpicture}
+\end{document}

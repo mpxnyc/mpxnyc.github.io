@@ -1,6 +1,6 @@
-#### Homogeneity 2: Identical distributions
+#### Identical structural distributions
 
-We assume that all structural equations contained in the vector $\mathbf f_{*}$ are identical.
+We assume [identical structural distributions](#def-identical-distributions) ([-@def-identical-distributions]): all structural equations contained in the vector $\mathbf f_{*}$ are identical, and their error terms are identically distributed.
 
 $$
 \mathbf f_{*}(\mathbf{U}_*, \mathbf{Pa(*)}) = \begin{bmatrix}

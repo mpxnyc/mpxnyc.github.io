@@ -1,9 +1,12 @@
 ##### Formal definitions
 
-{{< include ___definitions/def-graph-generator.qmd >}}
 {{< include ___definitions/def-npsem-ge.qmd >}}
 {{< include ___definitions/def-homogenous-random-network-interference.qmd >}}
 {{< include ___definitions/def-rnffrcitg.qmd >}}
 {{< include ___definitions/def-bipartite-npsem-ge.qmd >}}
 {{< include ___definitions/def-brnffrcistg.qmd >}}
-
+{{< include ___definitions/def-local-row-formation.qmd >}}
+{{< include ___definitions/def-dyad.qmd >}}
+{{< include ___definitions/def-local-tie-formation.qmd >}}
+{{< include ___definitions/def-dyadic-npsem.qmd >}}
+{{< include ___definitions/def-dbrnffrcistg.qmd >}}

@@ -6,7 +6,7 @@ targets::tar_source("../R_functions")
 #| fig-height: 8
 #| fig-width: 7
 #| label: fig-independence-swig
-#| fig-cap: "SWIG with no interference or spillover"
+#| fig-cap: "SWIG with no interference or contagion"
 #| 
 make_swig("independence")      |> 
   plot_swig(node_radius = 0.2, nudge_intervention_labels = 0.16) + 

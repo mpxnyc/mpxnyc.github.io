@@ -164,9 +164,7 @@ section  {
   }
   
   .callout-important {
-      margin-bottom: 200px;
-padding: 1em;
-   
+      margin-bottom: 3rem;
   }
   
   .callout-warning {
@@ -326,4 +324,56 @@ thead > strong {
 .abstract {
   margin-top: 100px;
   margin-bottom: 50px;
+}
+// Reference list at the end of a page (#refs): one entry per paragraph,
+// hanging indent, and room between entries.
+#sec-references {
+  margin-top: 3rem;
+}
+
+#refs.references {
+  margin-left: 0;
+  margin-top: 1rem;
+  margin-bottom: 3rem;
+  line-height: 1.55;
+
+  .csl-entry {
+    margin-left: 0;
+    padding-left: 2em;
+    text-indent: -2em;
+    margin-bottom: 0.9em;
+    overflow-wrap: anywhere;
+  }
+
+  .csl-entry a {
+    text-indent: 0;
+  }
+}
+
+
+// Toolkit boxes (outer .callout-important holding collapsible topics):
+// even padding inside the box, room under the last topic, even gaps.
+.callout-important.callout-titled > .callout-collapse > .callout-body-container,
+.callout-important.callout-titled > .callout-body-container {
+  padding: 0.75rem 1.25rem 1.5rem 1.25rem;
+  margin-bottom: 0;
+}
+
+.callout-important .callout-body-container > .callout {
+  margin-top: 0;
+  margin-bottom: 0.85rem;
+}
+
+.callout-important .callout-body-container > .callout:last-child {
+  margin-bottom: 0;
+}
+
+// Topic boxes inside a toolkit: room under their text when open.
+.callout-important .callout .callout-body-container {
+  padding-top: 0.5rem;
+  padding-bottom: 1rem;
+}
+
+.callout-important .callout .callout-body-container > :last-child {
+  margin-bottom: 0;
 }

@@ -1,7 +1,5 @@
 ::: {#def-ffrcistg .theorem}
 ## FFRCISTG model
 
-A finest fully randomized causally interpretable structured tree graph (FFRCISTG) is a causal model defined relative to an NPSEM-IE $\mathcal M$ under intervention regime $\Gamma$. By assumption, $\mathcal M$ satisfies: (1) [no spillover](#def-no-spillover), (2) [no interference](#def-no-interference), and (3) [identical distributions](#def-identical-distributions). 
-
-
+A finest fully randomized causally interpretable structured tree graph (FFRCISTG) is a causal model $\mathcal{C}=(\mathcal{M},\mathcal{M}^{(\Gamma)})$ of an NPSEM $\mathcal{M}$, where $\mathcal{M}$ satisfies (1) no contagion, (2) no interference, (3) identical structural distributions, and (4) single-world independence. The conditions are on $\mathcal{M}$, so they hold for every regime $\Gamma$; the same is true of the models below. See @rem-robins.
 :::

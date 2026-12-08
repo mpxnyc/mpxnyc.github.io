@@ -3,14 +3,12 @@
 ```{r}
 # Access custom defined functions
 targets::tar_source("R_functions")
-knitr::opts_chunk$set(cache = TRUE)
 
 ```
 
 
+
 ## {.unnumbered}
-
-
 
 
 {{< include __8_movement/preface.qmd >}}

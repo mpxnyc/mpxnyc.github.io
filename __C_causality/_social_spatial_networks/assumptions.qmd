@@ -6,7 +6,6 @@
 
 {{< include "__C_causality/_social_spatial_networks/_assumptions/no_spillover.qmd" >}}
 
-{{< include "__C_causality/_social_spatial_networks/_assumptions/random_network_interference.qmd" >}}
 
 {{< include "__C_causality/_social_spatial_networks/_assumptions/homogenous_random_network_interference.qmd" >}}
 

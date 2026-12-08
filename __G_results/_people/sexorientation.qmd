@@ -1,31 +1,16 @@
+###  Sexual orientation  {.unnumbered}
 
-### Sexual Orientation  {.unnumbered}
+`r targets::tar_read(config_list)[[1]][["variables"]][["sexOrientation"]][["question"]]`
 
 ::: {.panel-tabset}
-#### Show plot
+#### Overall
 
-```{r plot_bar_sexorientation}
-#| fig-height: 5
-#| fig-width: 5
-#| fig-align: center
+{{< include ___figures/fig-bar-sexorientation.qmd >}}
 
 
-make_table_freq1(sexOrientation) |>    
-  plot_bar() +
-  theme_mpxnyc_bar() +
-  scale_axis_mpxnyc() +
-  scale_fill_mpxnyc(name = "Sexual\norientation") +
-  theme_mpxnyc_nomargin()
-```
+#### Stratified
 
+{{< include ___figures/fig-stratified-radar-sexorientation.qmd >}}
 
-#### Show data
-
-```{r draw_table_sexorientation}
-
-
-make_table_freq1(sexOrientation) |>
-  draw_table_1("Sexual Orientation")
-```
 
 :::

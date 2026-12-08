@@ -1,12 +1,11 @@
 ::: {#def-separability .theorem}
 ## Separability
 
-The assumption that an [exposure mapping](#def-exposure-mapping) $g_i$ can be written:
+An exposure mapping $g_{ik}$ is separable if it can be written as unit $i$’s own value for each preceding covariate, alongside one summary per covariate:
 
 $$
-g_i(\mathbf{X}_1,\dots,\mathbf{X}_K) 
-  = \big[ \begin{pmatrix} X_{1i} \\ \dots \\ X_{Ki} \end{pmatrix},\, g_{1i}(\mathbf{X}_1),\, \dots,\, g_{Ki}(\mathbf{X}_K)\big]^T,
+g_{ik}(\mathbf{X}_1,\dots,\mathbf{X}_{k-1})=\Big[\underbrace{X_{1i},\dots,X_{k-1,i}}_{\in\,\mathbb{R}^{k-1}},\ \underbrace{g_{1i}(\mathbf{X}_1),\dots,g_{k-1,i}(\mathbf{X}_{k-1})}_{\text{each}\,\in\,\mathbb{R}}\Big]^T,
 $$
 
-where $X_{ki} \in \mathcal O_i$ is the $i^{th}$ entry of $\mathbf V_k$ and each $g_{ti} : \{0,1\}^n \to \mathbb{R}$ is a *component function* of $g_i$. A structural equation is said to be separable if its exposure mapping is separable. 
+where $X_{ti}\in\mathscr{O}_i$ is unit $i$’s own entry of covariate $\mathbf{X}_t$, and each $g_{ti}:\mathcal{R}(\mathbf{X}_t)\to\mathbb{R}$, called a component function of $g_{ik}$, summarizes covariate $\mathbf{X}_t$ on a network graph ([-@def-positional-invariance]). The value $g_{ti}(\mathbf{X}_t)$ is the network value of unit $i$ for $\mathbf{X}_t$. A structural equation is separable if its exposure mapping is.
 :::

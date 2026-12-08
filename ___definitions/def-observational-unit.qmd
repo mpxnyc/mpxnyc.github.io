@@ -1,10 +1,11 @@
 ::: {#def-observational-unit .theorem}
 ## Observational unit
 
-A sub-vector $\mathscr{O}_i, i \in [1,n]$ of the random variables $\mathbf V$ such that:
+Let $\mathcal{N}$ index the observational units, with $n=|\mathcal{N}|$. A sub-vector $\mathscr{O}_i$, $i\in\mathcal{N}$, of the random variables $\mathbf{V}$ such that
 
 $$
-\mathbf V = \big[ \mathscr{O}_1, ..., \mathscr{O}_n\big]^T
+\mathscr{O}_i\subset\mathbf{V},\qquad \mathscr{O}_i\cap\mathscr{O}_j=\emptyset,\quad i\neq j.
 $$
 
+The units exhaust $\mathbf{V}$, $\mathbf{V}=\bigcup_{i\in\mathcal{N}}\mathscr{O}_i$, in every model of this appendix except the random network NPSEM, whose relational variables belong to no unit ([-@def-npsem-ne]); in the bipartite random network NPSEM they belong to units again ([-@def-bipartite-npsem-ie]).
 :::

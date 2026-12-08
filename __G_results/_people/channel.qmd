@@ -1,30 +1,16 @@
-### Recruitment Channel  {.unnumbered}
+###  Recruitment channel  {.unnumbered}
+
+`r #targets::tar_read(config_list)[[1]][["variables"]][["channel"]][["question"]]`
 
 ::: {.panel-tabset}
-#### Show plot
+#### Overall
+
+{{< include ___figures/fig-bar-channel.qmd >}}
 
 
-```{r plot_bar_channel}
-#| fig-height: 5
-#| fig-width: 4
-#| fig-align: center
+#### Stratified
 
-make_table_freq1(channel) |>
-  plot_bar()  +
-  theme_mpxnyc_bar() +
-  scale_axis_mpxnyc() +
-  scale_fill_mpxnyc(name = "Recruitment\nchannel") +
-    theme_mpxnyc_nomargin()
-```
-
-#### Show data
-
-```{r table_bar_channel}
-
-
-make_table_freq1(channel) |>
-  draw_table_1("Channel")
-```
+{{< include ___figures/fig-stratified-radar-channel.qmd >}}
 
 
 :::
