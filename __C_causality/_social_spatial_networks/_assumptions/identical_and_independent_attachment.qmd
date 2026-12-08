@@ -4,13 +4,13 @@ In a [bipartite random network NPSEM](#def-bipartite-npsem-ie), each row of the 
 
 $$
 \begin{aligned}
-& \mathrlap{\text{Structural: Places }\ (\mathbb{R})} \\
+& \rlap{\text{Structural: Places }\ (\mathbb{R})} \\
 R_{sj} &= f_{ R_s}( U_{ R_{sj}},   g_{VR}(\mathbf{V}_{s-1}, {\Psi}_{s-1,\cdot j}) ) \\
 T_{sj} &= f_{ T_s}( U_{ T_{sj}},  R_{sj})                                 \\
-& \mathrlap{\text{Structural: People }\ (\mathbb{R})} \\
+& \rlap{\text{Structural: People }\ (\mathbb{R})} \\
 M_{si} &= f_{ M_s} ( U_{ M_{si}} ,  V_{s-1,i},    M_{s-1, i},  g_{TM}(\mathbf{T}_{s}, {\Psi}_{si\cdot}))       \\
 V_{si} &= f_{ V_s}( U_{ V_{si}},  M_{si},  V_{s-1, i})                                                \\
-& \mathrlap{\text{Structural: People in places }\ (\mathbb{R}^{1 \times q})} \\
+& \rlap{\text{Structural: People in places }\ (\mathbb{R}^{1 \times q})} \\
 {\Psi}_{si\cdot} &= F_{{\mathbf \Psi_s}}(\mathbf U_{{\Psi}_{si\cdot}}, c_{si}, r_{si})  \\
 \end{aligned}
 $$
