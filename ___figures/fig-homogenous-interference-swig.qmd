@@ -6,7 +6,7 @@ targets::tar_source("../R_functions")
 #| fig-height: 8
 #| label: fig-homogenous-interference-swig
 #| fig-width: 7
-#| fig-cap: "SWIG with homogenous"
+#| fig-cap: "SWIG with homogeneous network interference"
 #| 
 make_swig("homogenous_interference")      |> 
   plot_swig(node_radius = 0.2, nudge_intervention_labels = 0.16) + 

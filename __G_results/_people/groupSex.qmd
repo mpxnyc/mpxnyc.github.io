@@ -1,32 +1,16 @@
-### Sexual or physical contact with more than two other people at the same time  {.unnumbered}
+###  Recent physical or sexual contact in group setting  {.unnumbered}
 
+`r targets::tar_read(config_list)[[1]][["variables"]][["groupSex"]][["question"]]`
 
 ::: {.panel-tabset}
-#### Show plot
+#### Overall
 
-```{r plot_bar_groupsex}
-#| fig-height: 5
-#| fig-width: 3
-#| fig-align: center
-
-make_table_freq1(groupSex) |>  
-  plot_bar()  +
-  theme_mpxnyc_bar() +
-  scale_axis_mpxnyc() +
-  scale_fill_mpxnyc(name = "Group contact") +
-  theme_mpxnyc_nomargin()
-
-```
-
-#### Show data
-
-```{r table_bar_groupsex}
-#| fig-width: 7
-#| fig-height: 7
+{{< include ___figures/fig-bar-groupsex.qmd >}}
 
 
-make_table_freq1(groupSex) |> 
-  draw_table_1("Group Sex / Contact past 4 weeks") 
-```
+#### Stratified
+
+{{< include ___figures/fig-stratified-radar-groupsex.qmd >}}
+
 
 :::

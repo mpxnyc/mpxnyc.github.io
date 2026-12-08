@@ -1,6 +1,5 @@
 # Introduction {#sec-introduction}
 
-
 ## Background
 
 ### {.unnumbered}
@@ -31,9 +30,9 @@ As the immediate crisis shifted, we broadened the project’s goal: to document 
 
 Our findings show how patterns of **movement**, **mixing**, and **gathering** likely shaped mpox transmission — and how targeted, neighborhood-based interventions can help contain future outbreaks. Alongside these results, we share new descriptive statistics and new tools for measuring sensitive spatial data. In the spirit of open science, we have made our analytic code and data available.
 
-When traditional systems lagged, queer and trans New Yorkers built our own data infrastructure. The result is a unique dataset, new epidemiologic theory, and a foundation for rapid, community-led outbreak response. Together, these efforts offer a glimpse of what a [People’s Department of Health](../index.qmd#sec-seminar){.emphasize-orange} could look like.
+When traditional systems lagged, queer and trans New Yorkers built our own data infrastructure. The result is a unique dataset, new epidemiologic theory, and a foundation for rapid, community-led outbreak response. Together, these efforts offer a glimpse of what a [People’s Department of Health]{.emphasize} could look like.
 
-{{< include ___misc/banner_seminar.qmd >}}
+
 
 ## What this book presents
 

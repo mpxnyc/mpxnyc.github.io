@@ -11,6 +11,7 @@ format:
 
 
 
+
 ```{r packages, eval = FALSE}
 
 install.packages(c(
@@ -47,7 +48,9 @@ remotes::install_github("mpxnyc/mpxnyc")
 ```
 
 
+
 ```{r process_data}
+#| output: false
 
 targets::tar_make(reporter = "silent") # Run data pipeline
 
@@ -75,7 +78,6 @@ knitr::opts_chunk$set(cache = TRUE, cache.path = "_cache/index/")
 
 
 
-{{< include __0_index/peoples_department.qmd >}}
 
 {{< include __0_index/open_science.qmd >}}
 
@@ -87,7 +89,6 @@ knitr::opts_chunk$set(cache = TRUE, cache.path = "_cache/index/")
 
 {{< include __0_index/impact.qmd >}}
 
-{{< include ___misc/banner_seminar.qmd >}}
 
 {{< include __0_index/fine_text.qmd >}}
 

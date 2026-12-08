@@ -1,0 +1,16 @@
+###  PrEP use  {.unnumbered}
+
+`r targets::tar_read(config_list)[[1]][["variables"]][["hivPrep"]][["question"]]`
+
+::: {.panel-tabset}
+#### Overall
+
+{{< include ___figures/fig-bar-hivprep.qmd >}}
+
+
+#### Stratified
+
+{{< include ___figures/fig-stratified-radar-hivprep.qmd >}}
+
+
+:::

@@ -1,5 +1,5 @@
 ::: {#def-rnffrcitg .theorem}
-## RNFFRCISTG
+## RNFFRCISTG model
 
-A random network finest fully randomized causally interpretable structured tree graph (RNFFRCISTG) is a causal model defined relative to an [NPSEM-GE](#def-npsem-ge) which satisfies the (1) [no spillover](#def-no-spillover), (2) [homogenous random network interference](#def-homogenous-random-network-interference) with respect to [graph generators](#def-graph-generator) $\mathcal H$, and (3) [identical distributions](#def-identical-distributions) assumptions.
+A random network finest fully randomized causally interpretable structured tree graph (RNFFRCISTG) is a causal model $\mathcal{C}=(\mathcal{M},\mathcal{M}^{(\Gamma)})$ of an RNNPSEM $\mathcal{M}$, where $\mathcal{M}$ satisfies (1) no contagion, (2) homogeneous random network interference, (3) identical structural distributions, and (4) single-world independence, with each graph generator taken as a single variable: [-@def-single-world] is applied to the DAG in which each block $\boldsymbol{\psi}_t$ is one node, whose one-step-ahead counterfactual is the matrix $\boldsymbol{\psi}_t^{(\mathbf{pa})}$.
 :::

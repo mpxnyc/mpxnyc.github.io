@@ -1,7 +1,5 @@
 ::: {#def-nffrcistg .theorem}
-##  NFFRCISTG model
+## NFFRCISTG model
 
-A network finest fully randomized causally interpretable structured tree graph (NFFRCISTG) is a causal model defined relative to an NPSEM-IE $\mathcal M$ under intervention regime $\Gamma$. By assumption, $\mathcal M$ satisfies: (1) [no spillover](#def-no-spillover), (2) [homogenous network interference](#def-no-interference) with respect to some graph set $\mathcal H$, and (3) [identical distributions](#def-identical-distributions). 
-
-
+A network finest fully randomized causally interpretable structured tree graph (NFFRCISTG) is a causal model $\mathcal{C}=(\mathcal{M},\mathcal{M}^{(\Gamma)})$ of an NPSEM $\mathcal{M}$, where $\mathcal{M}$ satisfies (1) no contagion, (2) homogeneous network interference with respect to some graph set $\mathcal{H}$, (3) identical structural distributions, and (4) single-world independence.
 :::

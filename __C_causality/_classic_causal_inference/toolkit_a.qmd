@@ -18,6 +18,10 @@
 ::::
 
 :::: {.callout-note collapse="true" icon=false appearence="simple"}
+{{< include "__C_causality/_classic_causal_inference/_toolkit_a/single_world_independence.qmd" >}}
+::::
+
+:::: {.callout-note collapse="true" icon=false appearence="simple"}
 {{< include "__C_causality/_classic_causal_inference/_toolkit_a/dags_and_swigs.qmd" >}}
 ::::
 

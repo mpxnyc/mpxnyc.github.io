@@ -1,11 +1,11 @@
 ::: {#def-homogenous-random-network-interference .theorem}
-# Homogenous random network interference
+# Homogeneous random network interference
 
-An exposure mapping exhibits homogeneous random network interference with respect to a [set of graph generators](#def-graph-generator) 
+An exposure mapping in an RNNPSEM exhibits homogeneous random network interference if it exhibits homogeneous network interference with respect to the set of graph generators included in the model,
 
 $$
-\mathcal H = \{\mathbf \psi :  \mathbf \psi \subset \mathbf V \text{ is a graph generator} \}
-$$ 
-if it is separable and all its [component functions](#def-separability) are [network exposure mappings](#def-network-exposure-mapping) with respect to $\mathcal H$. An NPSEM exhibits homogenous random network interference if all its exposure mappings exhibit homogenous random network interference. 
+\mathcal{H}=\{\boldsymbol{\psi}:\boldsymbol{\psi}\subset\mathbf{V}\text{ is a graph generator}\},
+$$
 
+for every realization of them, with the same summary functions $\gamma_t$ ([-@def-positional-invariance]) for every realization. A unit’s network values then depend on the realized graph only through its neighbors and their weights. An RNNPSEM exhibits homogeneous random network interference if all the exposure mappings in the structural equations of its covariates do.
 :::

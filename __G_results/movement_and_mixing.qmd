@@ -3,10 +3,31 @@
 ## Spatial mixing 
 
 
-{{< include __G_results/_movement_and_mixing/mixing_age.qmd >}}
-{{< include __G_results/_movement_and_mixing/mixing_racegender.qmd >}}
-{{< include __G_results/_movement_and_mixing/mixing_sexorientation.qmd >}}
+### Age {.unnumbered}
 
+
+{{< include ___figures/fig-age-mixing-matrix.qmd >}}
+
+
+
+
+### Sexual orientation  {.unnumbered}
+
+
+{{< include ___figures/fig-sexorientation-mixing-matrix.qmd >}}
+
+
+
+
+
+### Race and gender modality {.unnumbered}
+
+
+{{< include ___figures/fig-racegender-mixing-matrix.qmd >}}
+
+
+
+`
 
 
 

@@ -1,12 +1,9 @@
 ```{r include=FALSE}
 targets::tar_source("R_functions")
-knitr::opts_chunk$set(cache = TRUE)
+
 ```
 
-
-
 # People {#sec-participants}
-
 
 {{< include __6_people/preface.qmd >}}
 {{< include __6_people/home_neighborhood.qmd >}}
@@ -14,14 +11,5 @@ knitr::opts_chunk$set(cache = TRUE)
 {{< include __6_people/connection.qmd >}}
 {{< include __6_people/health.qmd >}}
 {{< include __6_people/recruitment.qmd >}}
-
-{{< include ___misc/banner_seminar.qmd >}}
-
-
-
-
-
-
-
 
 

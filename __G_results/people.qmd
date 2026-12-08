@@ -2,17 +2,30 @@
 
 ## People
 
-
 {{< include __G_results/_people/racegender.qmd >}}
 {{< include __G_results/_people/age.qmd >}}
-{{< include __G_results/_people/channel.qmd >}}
-{{< include __G_results/_people/genderId.qmd >}}
 {{< include __G_results/_people/sexorientation.qmd >}}
-{{< include __G_results/_people/groupSex.qmd >}}
-{{< include __G_results/_people/race.qmd >}}
-{{< include __G_results/_people/sexorientation_racegender.qmd >}}
-{{< include __G_results/_people/hivprep_racegender.qmd >}}
-{{< include __G_results/_people/mpoxvax_racegender.qmd >}}
+{{< include __G_results/_people/channel.qmd >}}
+
+{{< include __G_results/_people/hivprep.qmd >}}
+{{< include __G_results/_people/hivstatus.qmd >}}
+{{< include __G_results/_people/hivsuppressed.qmd >}}
+{{< include __G_results/_people/mpoxcare.qmd >}}
+{{< include __G_results/_people/mpoxtest.qmd >}}
+{{< include __G_results/_people/covidtestpositive.qmd >}}
+{{< include __G_results/_people/stisymptoms.qmd >}}
+
+{{< include __G_results/_people/countfriends.qmd >}}
+{{< include __G_results/_people/countphysical.qmd >}}
+{{< include __G_results/_people/countsex.qmd >}}
+{{< include __G_results/_people/groupsex.qmd >}}
+{{< include __G_results/_people/traveltime.qmd >}}
+
+
+
+
+
+
 
 
 

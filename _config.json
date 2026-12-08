@@ -55,8 +55,8 @@
   "settings"            : {
                     "analytic_scale"        : "community",
                     "n_reps_graph"          : 1000,
-                    "person_data_file_path" : "____data/mpxnyc_person_data.R",
-                    "place_data_file_path"  : "____data/mpxnyc_place_data.R"
+                    "person_data_file_path" : "____data/mpxnyc_person_data.rds",
+                    "place_data_file_path"  : "____data/mpxnyc_place_data.rds"
                     },
   "variables"           : {
                     "censusTractHome"         : {
@@ -73,7 +73,6 @@
                                                   "label"             : "Age",
                                                   "type"              : "factor",
                                                   "response_options"  : {
-                                                                          "<18"  : "<18", 
                                                                           "18-24": "18-24", 
                                                                           "25-34": "25-34", 
                                                                           "35-44": "35-44", 
@@ -350,9 +349,9 @@
                                                                           "theatre/show"        : "Concert/Theatre/Show",
                                                                           "darkroom"            : "Dark Room/Sex Party",
                                                                           "sex-party"           : "Dark Room/Sex Party",
+                                                                          "private-residence-"  : "Private Residence",
                                                                           "dance-party"         : "Dance Party",
                                                                           "sport-game"          : "Sport Game",
-                                                                          "private-residence-"  : "Private Residence",
                                                                           "something-else"      : "Something Else"
                                                                           },
                                                   "cut_points"        : [],

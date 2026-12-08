@@ -1,0 +1,7 @@
+##### Single-world independence
+
+A causal model says how each variable responds when its inputs are set. Fix a value $\mathbf{pa}$ of the parents of a variable $V$. The *one-step-ahead counterfactual* $V^{(\mathbf{pa})}=f_V(\mathbf{pa},U_V)$ is the value $V$ would take if its parents were set to $\mathbf{pa}$ and nothing else changed. In Example 1, with the equations of @eq-fully-connected-dag, $A_2^{(l_1,l_2,l_3,a_1)}=f_{A_2}(U_{A_2},l_1,l_2,l_3,a_1)$ is the dress *Person 2* would wear if the three job statuses were set to $l_1$, $l_2$ and $l_3$ and *Person 1*'s dress to $a_1$.
+
+[Single-world independence](#def-single-world) ([-@def-single-world]) is the assumption that, for any one assignment $\mathbf{v}$ of values to all the variables, the one-step-ahead counterfactuals evaluated at those values, one for each variable, are mutually independent. The parent values all come from a single world, $\mathbf{v}$: the assumption says nothing about the joint law of $V^{(\mathbf{pa})}$ and $V^{(\mathbf{pa}')}$ for two different parent values, which no experiment could observe together. It is a statement about counterfactuals, not about the error terms, and it is assumption (4) of the FFRCISTG ([-@def-ffrcistg]).
+
+For *Person 1*, for example, it implies that $L_1$, $A_1^{(l_1,l_2,l_3)}$ and $Y_1^{(l_1,l_2,l_3,a_1,a_2,a_3)}$ are mutually independent for every choice of these values: nothing outside the model is a common cause of a person's job status, dress and job offers. This is what allows the effect of an intervention to be identified from observed data.

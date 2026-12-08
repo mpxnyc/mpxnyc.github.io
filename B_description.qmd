@@ -1,9 +1,11 @@
 ```{r include=FALSE}
 targets::tar_source("R_functions")
-knitr::opts_chunk$set(cache = TRUE)
+
 ```
 
 # SSNAC II: Description {#sec-appendix-analysis}
+  
+  
   
 {{< include __B_description/example.qmd >}}
 {{< include __B_description/node_characteristics.qmd >}}

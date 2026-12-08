@@ -1,23 +1,17 @@
 
-
 # Gatherings {#sec-venues}
 
 ```{r include=FALSE}
 targets::tar_source("R_functions")
-knitr::opts_chunk$set(cache = TRUE)
 ```
 
-
-
-
-
 ### {.unnumbered}
-
 
 
 {{< include ___figures/fig-gatherings.qmd >}}
 
 MPX NYC participants reported 604 total locations where they had physical or sexual contact in a group setting—what we call *gatherings*. Two in five gatherings occurred in private residences, and about a quarter took place at dance parties. Over half of gatherings were in Manhattan, while roughly one-third occurred in Brooklyn.  
+
 
 
 
@@ -34,9 +28,12 @@ MPX NYC participants reported 604 total locations where they had physical or sex
 
 
 
+
+
 ## Sexual contact and distance from home 
 
 Just less then one in three of all gatherings happened within the same community district as the participant’s home, one-third were in another borough, and the remainder were in a different community district within the same borough.
+
 
 
 {{< include ___figures/fig-placetype-bar-grid.qmd >}}

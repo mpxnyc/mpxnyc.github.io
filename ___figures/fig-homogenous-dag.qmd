@@ -8,7 +8,7 @@ targets::tar_source("../R_functions")
 #| fig-width: 7
 #| fig-align: center
 #| label: fig-homogenous-dag
-#| fig-cap: "Causal DAG with homogenous structure"
+#| fig-cap: "Causal DAG with homogeneous network interference"
 
 
 make_dag("homogenous_interference")            |> 

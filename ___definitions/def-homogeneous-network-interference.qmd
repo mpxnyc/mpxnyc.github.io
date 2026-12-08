@@ -1,8 +1,5 @@
 ::: {#def-homogeneous-network-interference .theorem}
 ## Homogeneous network interference
 
-The assumption that an exposure mapping $g_{ti}$ is separable and all its [component functions](#def-separability) are [network exposure mappings](#def-network-exposure-mapping) with respect to some graph set $\mathcal H$. An NPSEM satisfies homogenous network interference if all its exposure mappings satisfy homogenous network interference. 
-
-
+An exposure mapping exhibits homogeneous network interference with respect to a graph set $\mathcal{H}$ if it is separable with positionally invariant and bounded component functions with respect to $\mathcal{H}$. An NPSEM satisfies homogeneous network interference if all its exposure mappings do.
 :::
-

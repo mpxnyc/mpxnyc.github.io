@@ -1,8 +1,2 @@
-#### {.unnumbered}
 
-:::: {.alert .alert-secondary .alert-banner .p-t-2 .p-b-0 .m-t-10 .card .shadow }
-::: {.text-center }
-[Secure your seat for the [People's Department of Health Seminar Series](https://www.controlf.info/seminar-series){.emphasize .external target="_blank" .emphasize-orange}. Space is limited.]{.lead}
-:::
-::::
 

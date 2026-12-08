@@ -1,0 +1,16 @@
+###  Hookup travel time  {.unnumbered}
+
+`r targets::tar_read(config_list)[[1]][["variables"]][["travelTime"]][["question"]]`
+
+::: {.panel-tabset}
+#### Overall
+
+{{< include ___figures/fig-bar-traveltime.qmd >}}
+
+
+#### Stratified
+
+{{< include ___figures/fig-stratified-radar-traveltime.qmd >}}
+
+
+:::

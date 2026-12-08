@@ -1,32 +1,17 @@
-
-
-### Race and gender {.unnumbered}
-
+###  Race and gender identity  {.unnumbered}
 
 ::: {.panel-tabset}
-#### Show plot
+#### Race & Gender
 
-```{r plot_bar_demogroup}
-#| fig-height: 5
-#| fig-width: 5
-#| fig-align: center
+{{< include ___figures/fig-bar-racegender.qmd >}}
 
-make_table_freq1(demo_group) |>  
-  plot_bar() +
-  theme_mpxnyc_bar() +
-  scale_axis_mpxnyc() +
-  scale_fill_mpxnyc(name = "Race / gender") +
-  theme_mpxnyc_nomargin()
+#### Race
 
-```
-
-#### Show data
-
-```{r table_bar_demogroup}
+{{< include ___figures/fig-bar-race.qmd >}}
 
 
-make_table_freq1(demo_group) |>
-  draw_table_1("Race-Gender")
-```
+#### Gender
+
+{{< include ___figures/fig-bar-genderid.qmd >}}
 
 :::

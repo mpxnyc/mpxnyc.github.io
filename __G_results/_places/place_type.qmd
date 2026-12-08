@@ -1,0 +1,56 @@
+### Gathering type {.unnumbered}
+
+
+::: {.panel-tabset}
+
+#### Overall
+{{< include ___figures/fig-bar-placetype.qmd >}}
+
+
+
+#### By sex contact
+{{< include ___figures/fig-stratified-radar-placetype-placesex.qmd >}}
+
+#### By distance from home
+{{< include ___figures/fig-stratified-radar-placetype-distancefromhome.qmd >}}
+
+
+
+
+
+####  By both
+
+{{< include ___figures/fig-placetype-bar-grid.qmd >}}
+
+
+
+
+#### Data
+
+
+```{r table_radar_facet_placetype_placesex_distancefromhome}
+
+
+targets::tar_read(plotdata_placetype_distancefromhome_placeSex)  |>
+  draw_table_3("Venue type by home distance and sexual contact")
+
+
+
+```
+
+
+
+:::
+
+
+
+
+
+
+
+
+
+
+
+
+
