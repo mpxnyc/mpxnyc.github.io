@@ -4,17 +4,17 @@ Finally, for this example only, we assume that structural equations are identica
 
 $$
 \begin{aligned}
-& \mathrlap{\text{Structural: Places }\ (\mathbb{R})} \\
+& \rlap{\text{Structural: Places }\ (\mathbb{R})} \\
 R_{0j} &= f_{R_0}(U_{R_{0j}}) \\
 T_{0j} &= f_{T_0}(U_{T_{0j}}) \\
 R_{sj} &= f_{R}\big(U_{R_{sj}},\ g_{VR}(\mathbf{V}_{s-1}, \Psi_{s-1,\cdot j})\big) \\
 T_{sj} &= f_{T}(U_{T_{sj}}, R_{sj}) \\
-& \mathrlap{\text{Structural: People }\ (\mathbb{R})} \\
+& \rlap{\text{Structural: People }\ (\mathbb{R})} \\
 M_{0i} &= f_{M_0}(U_{M_{0i}}) \\
 V_{0i} &= f_{V_0}(U_{V_{0i}}) \\
 M_{si} &= f_{M}\big(U_{M_{si}},\ V_{s-1,i},\ M_{s-1,i},\ g_{TM}(\mathbf{T}_{s}, \Psi_{si\cdot})\big) \\
 V_{si} &= f_{V}(U_{V_{si}}, M_{si}, V_{s-1,i}) \\
-& \mathrlap{\text{Structural: People in places }\ (\mathbb{R}^{1\times q})} \\
+& \rlap{\text{Structural: People in places }\ (\mathbb{R}^{1\times q})} \\
 \Psi_{0i\cdot} &= F_{\Psi_0}(U_{\Psi_{0i\cdot}}) \\
 \Psi_{si\cdot} &= F_{\Psi}(U_{\Psi_{si\cdot}}, c_{si}, r_{si})
 \end{aligned}
