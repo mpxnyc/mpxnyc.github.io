@@ -18,7 +18,6 @@ knitr::opts_chunk$set(cache = TRUE)
 {{< include __C_causality/social_spatial_networks.qmd >}}
 {{< include __C_causality/identification_estimation.qmd >}}
 {{< include __C_causality/vaccine_model.qmd >}}
-{{< include __C_causality/acknowledgements.qmd >}}
 
 ## References {#sec-references .unnumbered}
 
@@ -60,3 +59,5 @@ knitr::opts_chunk$set(cache = TRUE)
 
 Every earlier version is kept in this site's public history on GitHub: see the history of the appendix's [sections](https://github.com/mpxnyc/mpxnyc.github.io/commits/development/__C_causality) and [definitions](https://github.com/mpxnyc/mpxnyc.github.io/commits/development/___definitions). Versions from 15 November 2026 onward are archived on Zenodo, each with its own DOI; [10.5281/zenodo.24263493](https://doi.org/10.5281/zenodo.24263493) covers all of them and always resolves to the latest. To cite a statement from a particular version, give that version's date and its DOI, or, for earlier versions, the commit that contains it.
 :::
+
+{{< include __C_causality/acknowledgements.qmd >}}
