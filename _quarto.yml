@@ -24,11 +24,12 @@ format:
   html:
     image: "_const/images/image_mpxnyc.png"
     include-in-header:
-      text: |
-        <style>
-        .quarto-title-meta-heading { display: none; }
-        .quarto-title-meta-contents { display: none; }
-        </style>
+      - text: |
+          <style>
+          .quarto-title-meta-heading { display: none; }
+          .quarto-title-meta-contents { display: none; }
+          </style>
+      - file: _const/posthog.html
     title-block-style: none
     embed-resources: false
     font: "Helvetica Neue"
