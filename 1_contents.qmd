@@ -15,6 +15,6 @@ format:
 
 {{< include __1_contents/at_a_glance.qmd >}}
 
+## Credits {.unnumbered}
 
-
-
+{{< include __0_index/fine_text.qmd >}}
