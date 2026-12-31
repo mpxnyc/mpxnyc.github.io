@@ -1,7 +1,7 @@
 mpxnyc_all <- function(n){
-  c("#F73C95", 
+  c("#D4176F", 
     "#FF99C5", 
-    "#009BE8", 
+    "#1D5FD6", 
     "#C5EFFF", 
     "#5D207A", 
     "#7F3F98", 
@@ -30,8 +30,8 @@ mpxnyc_light <- function(n){
 }
 
 mpxnyc_dark <- function(n){
-  c("#F73C95",
-    "#009BE8", 
+  c("#D4176F",
+    "#1D5FD6", 
     "#5D207A", 
     "#EA773D",  
     "#459B0E", 
@@ -39,7 +39,7 @@ mpxnyc_dark <- function(n){
 }
 
 mpxnyc_dark_blue <- function(n){
-  c("#009BE8")[1:n]
+  c("#1D5FD6")[1:n]
 }
 
 

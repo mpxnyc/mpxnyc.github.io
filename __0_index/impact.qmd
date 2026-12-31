@@ -6,4 +6,4 @@ These stories shaped national conversations on health equity, stigma, and queer-
 
 ## 
 
-![](/_const/images/news_logos.jpg){#press-logos fig-align="center" width="510"}
+![](/_const/images/news_logos.jpg){#press-logos fig-align="center" width="510" fig-alt="Logos of news outlets that covered MPX NYC, including The Washington Post, The New York Times, Science, The Atlantic, NBC News, STAT, Bloomberg, TIME, The Hill, Out, Teen Vogue, U.S. News, Last Week Tonight, AP, MIT Technology Review, MSNBC, NPR, the Los Angeles Times, Scientific American, WIRED and CBS News."}

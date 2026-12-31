@@ -5,6 +5,7 @@ project:
   type: book
   resources:
     - "CNAME"
+    - "_const/fonts/*"
   
 pdf-engine: pdflatex
 
@@ -36,6 +37,7 @@ format:
     grid: 
       gutter-width: 3.5em
     theme: "_const/custom_theme.scss"
+    css: "_const/mpx_identity.css"
     code-fold: true
     code-overflow: wrap
     code-tools: 
@@ -66,8 +68,6 @@ book:
   repo-actions: [source]
   repo-link-target: "_blank"
   bread-crumbs: true
-  google-analytics: "G-8EDGL4274R"
-  cookie-consent: true
   page-footer: 
     left: "Copyright 2025, Ctrl+F" 
     right: 

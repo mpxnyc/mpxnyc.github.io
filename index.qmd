@@ -1,11 +1,16 @@
 ---
 toc: false
 sidebar: false
+execute:
+  echo: false
 title-block-style: none
 format:
   html:
     toc: false
-    css: _const/custom_index.scss
+    code-tools: false
+    css:
+      - _const/custom_index.scss
+      - _const/mpx_identity.css
 
 ---
 

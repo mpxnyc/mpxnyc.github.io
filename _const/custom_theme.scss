@@ -2,9 +2,9 @@
 // Colors
  $bold-text-grey: #373737;
  $leading-grey: #bdbdbd;
- $primary: #009BE8;
+ $primary: #1D5FD6;
  $primary-light: #C5EFFF;
-   $secondary: #e83e8c;
+   $secondary: #D4176F;
  $secondary-light: #FF99C5;
  $tertiary: #EA773D;
  $tertiary-light: #FFAA7B;
@@ -18,9 +18,10 @@
 
  
 // Fonts
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+// Fonts are self-hosted in _const/fonts and declared in _const/mpx_identity.css
 
- $font-family-sans-serif: "Montserrat", sans-serif;
+ $font-family-sans-serif: "Public Sans", "Helvetica Neue", Arial, sans-serif;
+ $headings-font-family: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
  $font-family-monospace: "Source Code Pro", monospace;
 
 /*-- scss:mixins --*/

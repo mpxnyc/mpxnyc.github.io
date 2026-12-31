@@ -1,13 +1,59 @@
-:::: {.card .p-5 .pt-1 .mb-4 .rounded-3 .shadow .hero-banner .centered layout-align="center" .p-t-10}
-# ![](/_const/images/image_mpxnyc.svg){width="100"} {.unnumbered}
+```{=html}
+<div class="mpx-home">
+ <div class="mpx-dark">
+  <div class="mpx-wrap">
+   <div class="mpx-bar">
+    <a class="mpx-logo" href="./index.html"><span class="mpx-mark" aria-hidden="true"><i></i><i></i></span>MPX NYC <small>Community &amp; Connection</small></a>
+    <nav class="mpx-nav" aria-label="Site"><a href="./6_people.html">Findings</a><a href="./1_contents.html">Report</a><a href="./A_context.html">Methods</a><a href="https://github.com/mpxnyc" target="_blank" rel="noopener">Data &amp; code</a><a href="./2_intro.html">About</a></nav>
+   </div>
+   <div class="mpx-hero">
+    <div>
+     <span class="mpx-kicker">A community-led study of the 2022 mpox outbreak</span>
+     <h1>How queer and trans New Yorkers were connected through the places they shared</h1>
+     <p>A rapid, community-led study of networks and connection built by queer and trans New Yorkers, for queer and trans New Yorkers.</p>
+     <div class="mpx-btns"><a class="mpx-btn fill" href="./1_contents.html">Explore the report</a><a class="mpx-btn" href="./A_context.html">Learn the methods</a><a class="mpx-btn" href="https://github.com/mpxnyc" target="_blank" rel="noopener">Data and code</a></div>
+    </div>
+    <figure class="mpx-map">
+     <img src="./_const/images/districts_reach.webp" width="900" height="1087" alt="Map of New York City community districts. Five districts shaded pink, labelled MN04, MN10, QN01, BK01 and BK03, together reach about a third of participants. Eight more, shaded blue, mostly along Manhattan's West Side and in North and Central Brooklyn, bring coverage to about two-thirds.">
+     <figcaption><span><i class="mpx-sw" style="background:var(--mpx-pink-bright)"></i>5 districts reach about a third of participants</span><span><i class="mpx-sw" style="background:var(--mpx-blue-bright)"></i>8 more reach two-thirds</span></figcaption>
+    </figure>
+   </div>
+   <div class="mpx-stats">
+    <div><b>1,304</b><span>participants</span></div>
+    <div><b>616</b><span>gatherings reported</span></div>
+    <div><b>2022</b><span>August to November, online and anonymous</span></div>
+    <div><b>Census tract</b><span>finest location kept, never an address</span></div>
+   </div>
+  </div>
+ </div>
 
- [Community & Connection]{.display-6 .titletext} 
+ <div class="mpx-wrap">
+  <div class="mpx-sec">
+   <div class="mpx-head"><h2>Actionable insights</h2><a href="./6_people.html">All findings</a></div>
+   <div class="mpx-cards">
+    <div class="mpx-card"><span class="mpx-kicker">Private, not public</span><div class="big">63%</div><h3>of gatherings with sex were in someone's home</h3>
+     <div class="mpx-mini" aria-hidden="true"><div>Homes<i style="width:63%"></i><em>63%</em></div><div>Sex parties<i style="width:15%;opacity:.55"></i><em>15%</em></div><div>Dance parties<i style="width:9.4%;opacity:.35"></i><em>9%</em></div></div>
+     <p>Most contact occurs in private homes; outreach limited to sex-positive venues will miss most exposure.</p><a href="./7_gatherings.html">Chapter 7, Gatherings</a></div>
+    <div class="mpx-card"><span class="mpx-kicker" style="color:var(--mpx-blue)">Geographic hubs</span><div class="big">5 of 13</div><h3>community districts reach a third of participants under a contact-based strategy; all 13 reach two-thirds</h3>
+     <div class="mpx-cells" aria-hidden="true"><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+     <p>Neighborhood clusters act as local and city-wide bridges for connection and spread.</p><a href="./10_outbreaks.html">Chapter 10, Outbreaks</a></div>
+    <div class="mpx-card"><span class="mpx-kicker">Speed wins</span><div class="big">Speed</div><h3>beat strategic targeting</h3>
+     <div class="mpx-duo" aria-hidden="true"><div><b>Fast</b><br>as many people as possible</div><div><b>Targeted</b><br>limit geographic spread</div></div>
+     <p>In a choice between vaccinating strategically to limit geographic spread or vaccinating as many people as fast as possible, speed wins.</p></div>
+   </div>
+  </div>
 
-A rapid, community-led study of networks and connection built by queer and trans New Yorkers, for queer and trans New Yorkers
-
-::: text-center
-[Explore the Report](#sec-contents){.btn .btn-outline-primary .m-1 .btn-sm} [Learn the Methods](#sec-appendix-social-spatial){.btn .btn-outline-primary .m-1 .btn-sm} 
-:::
-
-[Research-first. Methods-forward. Built for community action.]{.small}
-::::
+  <div class="mpx-sec">
+   <div class="mpx-head"><h2>The report</h2><span>11 chapters, 7 appendices</span></div>
+   <ul class="mpx-chapters">
+    <li><a href="./6_people.html"><span class="n">6</span><span class="t">People<span class="d">Who took part, and how fast word spread</span></span></a></li>
+    <li><a href="./7_gatherings.html"><span class="n">7</span><span class="t">Gatherings<span class="d">Where people had contact, and how far from home</span></span></a></li>
+    <li><a href="./8_movement.html"><span class="n">8</span><span class="t">Movement<span class="d">How gatherings joined neighborhoods across boroughs</span></span></a></li>
+    <li><a href="./9_mixing.html"><span class="n">9</span><span class="t">Mixing<span class="d">Which groups shared the same districts</span></span></a></li>
+    <li><a href="./10_outbreaks.html"><span class="n">10</span><span class="t">Outbreaks<span class="d">Two vaccination strategies, district by district</span></span></a></li>
+    <li><a href="./C_causality.html"><span class="n">C</span><span class="t">SSNAC III: Causality<span class="d">The causal framework for connected populations</span></span></a></li>
+   </ul>
+  </div>
+ </div>
+</div>
+```

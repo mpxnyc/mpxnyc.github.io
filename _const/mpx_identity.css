@@ -1,0 +1,203 @@
+/* ==========================================================
+   MPX NYC identity
+   A data-report look of its own: dark masthead, Schibsted Grotesk
+   headings, Public Sans text, pink for people and blue for places
+   (the pairing used in the study's own person–place figures).
+   Loaded after the Bootstrap theme, so these rules win.
+   ========================================================== */
+
+@font-face{font-family:"Schibsted Grotesk";src:url("fonts/schibsted-grotesk-latin-500-normal.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url("fonts/schibsted-grotesk-latin-600-normal.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url("fonts/schibsted-grotesk-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Public Sans";src:url("fonts/public-sans-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Public Sans";src:url("fonts/public-sans-latin-500-normal.woff2") format("woff2");font-weight:500;font-display:swap}
+
+:root{
+  --mpx-head:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;
+  --mpx-body:"Public Sans","Helvetica Neue",Arial,sans-serif;
+  --mpx-ink:#101318;
+  --mpx-muted:#5b616b;
+  --mpx-night:#0e1116;
+  --mpx-night-panel:#171c24;
+  --mpx-night-ink:#eef0f3;
+  --mpx-night-muted:#9aa3af;
+  --mpx-pink:#d4176f;
+  --mpx-pink-bright:#ff5aa8;
+  --mpx-blue:#1d5fd6;
+  --mpx-blue-bright:#4f93ff;
+  --mpx-tint:#f2f2ef;
+  --mpx-tint2:#f7f7f5;
+  --mpx-pink-wash:#fde7f1;
+  --mpx-blue-wash:#e6efff;
+  --bs-link-color:var(--mpx-blue);
+  --bs-link-hover-color:var(--mpx-blue);
+  --bs-body-font-family:var(--mpx-body);
+}
+
+/* ---------- Base type ---------- */
+body{font-family:var(--mpx-body);color:var(--mpx-ink);font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased}
+p{font-size:16.5px;line-height:1.65}
+a,a:link,a:visited{color:var(--mpx-blue)}
+strong{font-weight:500;color:var(--mpx-ink)}
+
+h1,.h1,h2,.h2,h3,.h3,h4,.h4,.title,.display-6,.display-7{font-family:var(--mpx-head);letter-spacing:-.015em}
+main.content h1,main.content .h1,main.content h1.title{
+  text-align:left;color:var(--mpx-ink);font-weight:700;line-height:1.08;
+  padding:8px 0 0;margin:0 0 24px;font-size:clamp(32px,4.4vw,46px)}
+main.content h1 .chapter-number,main.content h2 .header-section-number,main.content h3 .header-section-number,main.content h4 .header-section-number{color:var(--mpx-pink)}
+main.content h2,main.content .h2{color:var(--mpx-ink);font-weight:650;font-size:clamp(23px,2.6vw,28px);line-height:1.15;margin-top:2.6rem;padding-bottom:0}
+main.content h3,main.content .h3{color:var(--mpx-ink);font-weight:600;font-size:20px;line-height:1.25;margin-top:2rem;padding-bottom:0}
+main.content h4,main.content .h4{color:var(--mpx-ink);font-weight:600;font-size:17px;padding-bottom:6px}
+main.content h3:empty,main.content h2:empty{display:none}
+
+/* The old theme gave every section 200px of space below; that is
+   where the long empty gaps came from. */
+section{margin-bottom:2.5rem}
+.callout-tip{margin-top:2rem}
+.callout-warning{margin-bottom:2rem}
+
+/* ---------- Masthead bar (phones) and breadcrumbs ---------- */
+.quarto-secondary-nav{background-color:var(--mpx-night)!important;color:var(--mpx-night-ink)}
+.quarto-secondary-nav .breadcrumb-item a,.quarto-secondary-nav .breadcrumb-item,.quarto-secondary-nav .breadcrumb-item+.breadcrumb-item::before,
+.quarto-secondary-nav .quarto-btn-toggle,.quarto-secondary-nav .quarto-search-button{color:var(--mpx-night-ink)!important}
+.quarto-title-breadcrumbs .breadcrumb{font-size:13.5px}
+.quarto-title-breadcrumbs .breadcrumb a{color:var(--mpx-muted)}
+
+/* ---------- Sidebar ---------- */
+#quarto-sidebar{font-family:var(--mpx-body)}
+#quarto-sidebar .sidebar-logo{max-width:56px!important;max-height:56px}
+#quarto-sidebar .sidebar-item a,#quarto-sidebar .sidebar-link{color:var(--mpx-muted);font-size:14.5px;border-radius:6px}
+#quarto-sidebar .sidebar-link{padding:3px 8px}
+#quarto-sidebar .sidebar-link:hover{color:var(--mpx-ink);text-decoration:none}
+#quarto-sidebar .sidebar-link.active{color:var(--mpx-ink);background:var(--mpx-tint);font-weight:500}
+#quarto-sidebar .sidebar-link.active .chapter-number{color:var(--mpx-pink)}
+#quarto-sidebar .sidebar-item-section>.sidebar-item-container .sidebar-item-text,
+#quarto-sidebar .sidebar-item-section>.sidebar-item-container a{font-family:var(--mpx-head);font-weight:600;color:var(--mpx-ink)}
+#quarto-sidebar .aa-DetachedSearchButton,#quarto-sidebar .aa-Form{border-radius:8px;border-color:#e2e3e6}
+
+/* ---------- On this page ---------- */
+#quarto-margin-sidebar,#TOC{font-size:13.5px}
+#TOC h2,#toc-title{font-family:var(--mpx-head);font-weight:600;font-size:13px;color:var(--mpx-muted);margin-top:0}
+#TOC a.nav-link{color:var(--mpx-muted);border-left-color:transparent}
+#TOC a.nav-link.active{color:var(--mpx-ink);border-left-color:var(--mpx-pink)}
+.quarto-margin-footer,.toc-actions a{color:var(--mpx-muted)}
+
+/* ---------- Figures ---------- */
+main.content .quarto-float.quarto-figure,main.content .cell-output-display>.quarto-figure{
+  background:#fff;border-radius:10px;box-shadow:0 0 0 1px rgba(16,19,24,.07);padding:18px 18px 12px;margin:1.6rem 0}
+main.content figcaption,main.content .figure-caption,main.content .quarto-float-caption{
+  font-size:13.5px;color:var(--mpx-muted);text-align:left;margin-top:10px}
+main.content .quarto-float-caption::first-line{color:var(--mpx-ink)}
+
+/* ---------- Tables ---------- */
+main.content table{font-size:14.5px;font-variant-numeric:tabular-nums}
+main.content .gt_table{font-family:var(--mpx-body)!important}
+main.content .gt_table td,main.content .gt_table th{border-color:transparent!important}
+main.content .gt_table tbody tr:nth-child(odd) td{background:var(--mpx-tint2)}
+main.content .gt_heading .gt_title{font-family:var(--mpx-head)!important;font-weight:600!important}
+
+/* ---------- Callouts: soft fields, no hard rules ---------- */
+.callout{border:0!important;border-radius:10px!important;box-shadow:none!important}
+.callout.callout-style-default,.callout.callout-style-simple{border-left:0!important}
+.callout-note{background:var(--mpx-pink-wash)}
+.callout-important{background:var(--mpx-blue-wash)}
+.callout-tip,.callout-warning,.callout-caution{background:var(--mpx-tint2)}
+.callout .callout-header{background:transparent!important;border:0!important;font-family:var(--mpx-head);font-weight:600}
+.callout-note .callout-header,.callout-note .callout-icon::before{color:var(--mpx-pink)}
+.callout-important .callout-header,.callout-important .callout-icon::before{color:var(--mpx-blue)}
+
+/* ---------- Buttons and the old hero card ---------- */
+.btn-outline-primary{color:var(--mpx-ink);border-color:rgba(16,19,24,.3);border-radius:8px}
+.btn-outline-primary:hover{background:var(--mpx-ink);border-color:var(--mpx-ink);color:#fff}
+.card,.hero-banner{border:0!important;border-radius:10px;box-shadow:0 0 0 1px rgba(16,19,24,.07)!important}
+.emphasize,.titletext{color:var(--mpx-pink);font-family:var(--mpx-head)}
+.emphasize-orange{color:var(--mpx-blue);font-family:var(--mpx-head)}
+.video-wrapper{background-color:var(--mpx-tint)}
+#leading{color:var(--mpx-muted)}
+
+/* ---------- Code folds stay, quieter ---------- */
+details.code-fold>summary{color:var(--mpx-muted)}
+
+/* ---------- Footer ---------- */
+.nav-footer{background:var(--mpx-tint2);border-top:0;color:var(--mpx-muted);font-size:13.5px}
+.nav-page{font-family:var(--mpx-head)}
+.nav-page a{color:var(--mpx-ink)}
+
+/* ==========================================================
+   Home page hero (from __0_index/hero.qmd)
+   ========================================================== */
+.mpx-home{font-family:var(--mpx-body);color:var(--mpx-ink);width:100vw;margin-left:calc(50% - 50vw);margin-top:-62px;position:relative}
+@media (max-width:991px){.mpx-home{margin-top:-48px}}
+html:has(.mpx-home),html:has(.mpx-home) body{overflow-x:clip}
+.mpx-home *{box-sizing:border-box;min-width:0}
+main.content .mpx-home h1,main.content .mpx-home h2,main.content .mpx-home h3,.mpx-home h1,.mpx-home h2,.mpx-home h3{font-family:var(--mpx-head);text-align:left;padding:0;margin:0;letter-spacing:-.018em}
+.mpx-dark{background:var(--mpx-night);color:var(--mpx-night-ink)}
+.mpx-wrap{max-width:1140px;margin-inline:auto;padding-inline:clamp(16px,4vw,44px)}
+.mpx-bar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:16px}
+.mpx-logo{display:flex;align-items:center;gap:10px;font-family:var(--mpx-head);font-weight:700;font-size:17px;color:var(--mpx-night-ink)!important;white-space:nowrap}
+.mpx-logo small{font-family:var(--mpx-body);font-weight:400;font-size:13px;color:var(--mpx-night-muted)}
+.mpx-mark{display:inline-flex;gap:3px;align-items:center}.mpx-mark i{width:10px;height:10px;border-radius:50%;background:var(--mpx-pink-bright)}.mpx-mark i+i{border-radius:2px;background:var(--mpx-blue-bright)}
+.mpx-nav{display:flex;gap:24px;font-size:14.5px}.mpx-nav a{color:var(--mpx-night-ink)!important}
+.mpx-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(28px,5vw,64px) clamp(24px,3vw,40px)}
+.mpx-kicker{display:block;font-family:var(--mpx-head);font-weight:600;font-size:14px;color:var(--mpx-pink);margin-bottom:12px}
+.mpx-dark .mpx-kicker{color:var(--mpx-pink-bright)}
+.mpx-home .mpx-hero h1{color:var(--mpx-night-ink);font-weight:700;font-size:clamp(30px,4.2vw,46px);line-height:1.05}
+.mpx-hero p{color:var(--mpx-night-muted);margin-top:16px;max-width:44ch;font-size:17px}
+.mpx-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.mpx-btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;border:1px solid rgba(238,240,243,.35);color:var(--mpx-night-ink)!important;font-weight:500;font-size:15px}
+.mpx-btn:hover{background:rgba(238,240,243,.08);text-decoration:none}
+.mpx-btn.fill{background:var(--mpx-pink-bright);border-color:var(--mpx-pink-bright);color:#14060d!important}
+.mpx-map{margin:0}
+.mpx-map img{width:100%;height:auto;max-height:520px;object-fit:contain;display:block}
+.mpx-map figcaption{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mpx-night-muted);margin-top:8px}
+.mpx-map figcaption span{display:inline-flex;align-items:center;gap:6px}
+.mpx-sw{width:11px;height:11px;border-radius:2px;display:inline-block}
+.mpx-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(238,240,243,.1);border-radius:10px;overflow:hidden;margin-bottom:clamp(28px,4vw,52px)}
+.mpx-stats div{background:var(--mpx-night-panel);padding:16px 18px;display:grid;gap:2px}
+.mpx-stats b{font-family:var(--mpx-head);font-weight:650;font-size:clamp(22px,2.6vw,30px);letter-spacing:-.02em;color:var(--mpx-night-ink)}
+.mpx-stats span{font-size:13px;color:var(--mpx-night-muted);line-height:1.4}
+.mpx-sec{padding-block:clamp(32px,4vw,56px) 0}
+.mpx-sec h2{font-size:clamp(22px,2.6vw,28px);font-weight:650;color:var(--mpx-ink)}
+.mpx-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.mpx-card{background:#fff;border-radius:10px;padding:20px;box-shadow:0 0 0 1px rgba(16,19,24,.07);display:grid;gap:10px;align-content:start}
+.mpx-card .big{font-family:var(--mpx-head);font-weight:650;font-size:clamp(34px,4vw,46px);line-height:1;letter-spacing:-.03em}
+.mpx-card h3{font-size:17px;line-height:1.3;font-weight:600}
+.mpx-card p{color:var(--mpx-muted);font-size:14.5px;margin:0}
+.mpx-card a{font-size:14px}
+.mpx-mini{display:grid;gap:5px}
+.mpx-mini div{display:grid;grid-template-columns:86px 1fr 36px;gap:8px;align-items:center;font-size:12.5px;color:var(--mpx-muted)}
+.mpx-mini i{height:8px;border-radius:2px;display:block;background:var(--mpx-pink)}
+.mpx-mini em{font-style:normal;text-align:right;color:var(--mpx-ink);font-variant-numeric:tabular-nums}
+.mpx-cells{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:4px}
+.mpx-cells i{aspect-ratio:1;border-radius:3px;background:var(--mpx-blue);opacity:.35}.mpx-cells i.p{background:var(--mpx-pink);opacity:1}
+.mpx-duo{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mpx-duo div{border-radius:6px;padding:8px 10px;font-size:12.5px;line-height:1.35;background:var(--mpx-tint)}
+.mpx-duo div:first-child{background:var(--mpx-pink-wash)}
+.mpx-chapters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 28px;margin:16px 0 0;padding:0;list-style:none}
+.mpx-chapters a{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:baseline;padding:10px 12px;border-radius:8px;color:var(--mpx-ink)!important}
+.mpx-chapters a:hover{background:var(--mpx-tint);text-decoration:none}
+.mpx-chapters .n{font-family:var(--mpx-head);font-weight:600;color:var(--mpx-muted);font-size:14px}
+.mpx-chapters .t{font-weight:500}.mpx-chapters .d{display:block;color:var(--mpx-muted);font-size:13.5px;font-weight:400}
+.mpx-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.mpx-head a,.mpx-head span{font-size:14px}
+.mpx-head span{color:var(--mpx-muted)}
+.mpx-home+*{margin-top:2.5rem}
+
+@media (max-width:860px){
+  .mpx-nav{display:none}
+  .mpx-hero,.mpx-cards,.mpx-chapters{grid-template-columns:minmax(0,1fr)}
+  .mpx-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mpx-map img{max-height:380px}
+  .mpx-logo small{display:none}
+}
+
+/* ---------- Press logos: kept on the home page, set quietly in greyscale ---------- */
+#press-logos img,img#press-logos{filter:grayscale(1);opacity:.75;mix-blend-mode:multiply;max-width:520px;width:100%;height:auto}
+
+/* ---------- Folded code: keep the folds, close the empty space they leave ---------- */
+main.content details.code-fold{margin:0}
+main.content details.code-fold>summary{padding:0;line-height:0}
+main.content .cell:has(> details.code-fold:only-child){margin:0}
+#TOC a.nav-link.active,#TOC .nav-link.active{color:var(--mpx-ink)!important;border-left-color:var(--mpx-pink)!important}
+/* Untitled headings (Quarto gives them ids section, section-1, ...) leave a blank line; hide them */
+main.content section[id^="section"]>h2:first-child,main.content section[id^="section"]>h3:first-child{display:none}

@@ -19,17 +19,6 @@ This online book presents **MPX NYC**—an anonymous, web-based study that maps 
 <br>
 <br>
 
-[ACTIONABLE INSIGHTS]{.emphasize}
-
-Some of what we learned about stopping an outbreak:
-
-1. **Private, not public.** Most contact occurs in private homes; outreach limited to sex-positive venues will miss most exposure.  
-2. **Geographic hubs.** Neighborhood clusters act as local and city-wide bridges for connection and spread.  
-3. **Speed wins.** In a choice between vaccinating strategically to limit geographic spread or vaccinating as many people as fast as possible—**speed wins**.
-<br>
-<br>
-
-
 [CAUSAL INFERENCE FOR NETWORKS]{.emphasize}
 
 This study led us to develop **SSNAC**—*Social and Spatial Network Analysis with Causal Interpretation*—a framework extending causal inference methods to account for interconnected populations. SSNAC helps researchers conceptualize, collect, and **analyze data about social and spatial networks**, not isolated individuals.
