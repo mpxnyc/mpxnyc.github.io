@@ -5,7 +5,9 @@ title-block-style: none
 format:
   html:
     toc: false
-    css: _const/custom_index.scss
+    css:
+      - _const/custom_index.scss
+      - _const/reader.css
 
 ---
 
@@ -13,6 +15,7 @@ format:
 
 
 ```{r packages, eval = FALSE}
+#| include: false
 
 install.packages(c(
   "cowplot",
@@ -50,7 +53,7 @@ remotes::install_github("mpxnyc/mpxnyc")
 
 
 ```{r process_data}
-#| output: false
+#| include: false
 
 targets::tar_make(reporter = "silent") # Run data pipeline
 
@@ -60,6 +63,7 @@ targets::tar_make(reporter = "silent") # Run data pipeline
 
 
 ```{r}
+#| include: false
 targets::tar_source("R_functions") # Access custom defined functions
 ```
 
@@ -69,28 +73,9 @@ knitr::opts_chunk$set(cache = TRUE, cache.path = "_cache/index/")
 ```
 
 
-{{< include __0_index/hero.qmd >}}
-
-
-
-
-{{< include __0_index/welcome.qmd >}}
-
-
-
-
-{{< include __0_index/open_science.qmd >}}
-
-{{< include __0_index/why_matters.qmd >}}
-
-{{< include __0_index/who_we_are.qmd >}}
-
-{{< include __0_index/why_self_publish.qmd >}}
-
-{{< include __0_index/impact.qmd >}}
-
-
-{{< include __0_index/fine_text.qmd >}}
+::: {.column-screen}
+{{< include __0_index/reader.qmd >}}
+:::
 
 # Home {.hidden .unnumbered }
 

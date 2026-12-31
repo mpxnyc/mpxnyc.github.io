@@ -1,0 +1,192 @@
+```{=html}
+<div class="reader">
+
+<nav class="rnav" aria-label="Page">
+  <a href="#top" aria-label="MPX NYC home"><img src="/_const/images/image_mpxnyc.png" alt="MPX NYC"></a>
+  <div class="links">
+    <a href="#findings">Findings</a>
+    <a href="#how">How</a>
+    <a href="#go-deeper">Go deeper</a>
+    <a href="#about">About</a>
+  </div>
+</nav>
+
+<header class="band hero" id="top" data-section="hero">
+  <div class="wrap">
+    <div class="intro">
+      <div class="kicker">Community &amp; Connection</div>
+      <h1>How queer and trans New Yorkers mapped an outbreak</h1>
+    </div>
+    <figure>
+      <img src="/_const/images/reader/gatherings-map.webp" width="900" height="643" alt="Map of New York City community districts shaded by how many gatherings participants reported. The darkest districts are in Manhattan's West Side and North Brooklyn.">
+      <figcaption>Where participants gathered with physical or sexual contact. Darker pink means more gatherings.</figcaption>
+    </figure>
+    <div class="rest">
+      <p class="lede">In 2022, 1,304 people told us, anonymously, where they live and where they gather. Together their answers form a map of how our communities connect, and what that means for stopping the next outbreak.</p>
+      <div class="btns">
+        <a class="btn" href="#findings">See the three findings</a>
+        <a class="btn alt" href="1_contents.html" data-resource="report" data-format="web">Read the full report</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="findings" data-section="findings">
+  <div class="wrap">
+    <div class="kicker">What we found</div>
+    <h2>Three things that change how to respond</h2>
+
+    <div class="find">
+      <div class="txt">
+        <div class="big">63%<small>of gatherings where people had sex were in private homes</small></div>
+        <h3>Private, not public</h3>
+        <p>Outreach that only reaches sex-positive venues will miss most exposure. Across all 616 gatherings people reported, two in five were in someone's home.</p>
+        <a class="more" href="7_gatherings.html" data-resource="chapter_gatherings" data-format="web">Read the gatherings chapter</a>
+      </div>
+      <div class="panel">
+        <div class="tabs" role="group" aria-label="Which gatherings">
+          <button type="button" id="t-sex" aria-pressed="true" data-set="sex">Gatherings with sex</button>
+          <button type="button" id="t-all" aria-pressed="false" data-set="all">All gatherings</button>
+        </div>
+        <div id="reader-bars"></div>
+        <p class="note">Share of gatherings by type of place. MPX NYC, 2022.</p>
+      </div>
+    </div>
+
+    <div class="find flip">
+      <div class="txt">
+        <div class="big">5<small>neighborhoods reach about 1 in 3 participants</small></div>
+        <h3>A few neighborhoods connect the city</h3>
+        <p>Hell's Kitchen and Chelsea, Williamsburg and Greenpoint, Central Harlem North, Bedford-Stuyvesant West and Astoria act as hubs. Thirteen districts reach two in three participants.</p>
+        <a class="more" href="10_outbreaks.html" data-resource="chapter_outbreaks" data-format="web">Read the outbreaks chapter</a>
+      </div>
+      <figure class="fig">
+        <img src="/_const/images/reader/districts-map.webp" width="900" height="1157" alt="Map of New York City community districts. Five labelled pink districts, MN04, MN10, BK01, BK03 and QN01, are the first group to vaccinate; blue districts are the second group.">
+        <figcaption>Pink districts come first in a plan that vaccinates where the most unvaccinated people live and gather.</figcaption>
+      </figure>
+    </div>
+
+    <div class="find">
+      <div class="txt">
+        <div class="big">Speed<small>wins over careful targeting</small></div>
+        <h3>Vaccinate as many people as fast as possible</h3>
+        <p>We compared vaccinating to limit spread between neighborhoods with vaccinating to reach the most people quickly. Reaching people fast covered more of the community sooner, even though the other plan broke the network apart faster.</p>
+        <a class="more" href="10_outbreaks.html#network-impact" data-resource="chapter_outbreaks" data-format="web">See the network results</a>
+      </div>
+      <figure class="fig">
+        <img src="/_const/images/reader/network-split.webp" width="900" height="1350" alt="Two stacked charts showing the share of participants vaccinated as more community districts are added, under a contact strategy and a movement strategy.">
+        <figcaption>Pink is the share vaccinated as districts are added, one at a time.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="band how" id="how" data-section="how">
+  <div class="wrap">
+    <div class="kicker">How it worked</div>
+    <h2>Built by our communities in a few weeks</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Map</h3><p>People tapped a city map to mark home and the places they gathered. The phone turned each spot into a census tract before anything was saved, so no address was ever stored.</p></div>
+      <div class="step"><div class="n">2</div><h3>Share</h3><p>Each person could pass a private survey link to recent friends and partners. That let the study follow real connections while staying anonymous.</p></div>
+      <div class="step"><div class="n">3</div><h3>Analyse</h3><p>We linked people through the places they share and built SSNAC, a way to reason about cause and effect when people are connected rather than separate.</p></div>
+    </div>
+    <div class="pics">
+      <figure class="fig"><img src="/_const/images/reader/mapper.webp" width="900" height="609" alt="Screenshot of the MPX NYC Person–Place Mapper showing a city map where participants mark places."><figcaption>The Person–Place Mapper.</figcaption></figure>
+      <figure class="fig"><img src="/_const/images/reader/person-place.webp" width="900" height="825" alt="Diagram of a small network linking people to the places they share."><figcaption>People connect through the places they share.</figcaption></figure>
+    </div>
+    <a class="more" href="3_data_methods.html" data-resource="chapter_methods" data-format="web">Read the methods</a>
+  </div>
+</section>
+
+<section class="band" id="go-deeper" data-section="go_deeper">
+  <div class="wrap">
+    <div class="kicker">Go deeper</div>
+    <h2>Choose how you want to learn more</h2>
+    <div class="paths">
+      <div class="path">
+        <h3>Read the report</h3>
+        <p>The full online book, chapter by chapter.</p>
+        <ul>
+          <li><a href="2_intro.html" data-resource="chapter_intro" data-format="web">Introduction <span>web</span></a></li>
+          <li><a href="6_people.html" data-resource="chapter_people" data-format="web">Results <span>web</span></a></li>
+          <li><a href="11_discussion.html" data-resource="chapter_conclusion" data-format="web">Conclusion <span>web</span></a></li>
+        </ul>
+      </div>
+      <div class="path">
+        <h3>Read the papers</h3>
+        <p>Preprints for researchers.</p>
+        <ul>
+          <li><a href="https://arxiv.org/abs/2612.46207" data-resource="arxiv_dataset" data-format="paper">The dataset <span>arXiv</span></a></li>
+          <li><a href="https://arxiv.org/abs/2612.43330" data-resource="arxiv_methods" data-format="paper">The methods <span>arXiv</span></a></li>
+        </ul>
+      </div>
+      <div class="path">
+        <h3>Watch and listen</h3>
+        <p>Short explainers in Keletso's own voice.</p>
+        <ul>
+          <li><a href="https://soundcloud.com/keletso-makofane/mpx-nyc-explained-in-a-new-york-minute" data-resource="audio_explainer" data-format="audio">MPX NYC in a minute <span>audio</span></a></li>
+          <li class="soon">SSNAC explainer video, coming soon</li>
+        </ul>
+      </div>
+      <div class="path">
+        <h3>Get the data and code</h3>
+        <p>Everything needed to check or reuse the work.</p>
+        <ul>
+          <li><a href="https://doi.org/10.5281/zenodo.24263493" data-resource="data_zenodo" data-format="data">Full volume <span>Zenodo</span></a></li>
+          <li><a href="https://github.com/orgs/mpxnyc/repositories" data-resource="code_github" data-format="code">Code <span>GitHub</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band about" id="about" data-section="about">
+  <div class="wrap">
+    <div class="kicker">Who we are</div>
+    <h2>A queer- and trans-led response</h2>
+    <div class="cols">
+      <div>
+        <p>MPX NYC was run by RESPND-MI, a collaboration of researchers, clinicians, organizers, mpox patients, influencers and party promoters formed during the 2022 outbreak. A weekly LGBTQ+ Community Forum shaped the study from design to outreach.</p>
+        <p>Principal investigator: Keletso Makofane, MPH, PhD. Co-investigators: Jennifer Barnes-Balenciaga, Nicholas Diamond, MPH, Elle Lett, PhD, Cody Nolan, MD, Martez Smith, LMSW, PhD, Nguyen Tran, MPH, PhD.</p>
+        <p>Approved by the Harvard T.H. Chan School of Public Health IRB (IRB22-0761). Contact Keletso at keletso@controlf.consulting.</p>
+        <a class="more" href="1_contents.html#acknowledgements" data-resource="credits" data-format="web">Full credits and funders</a>
+      </div>
+      <div class="cite">
+        <strong>How to cite</strong>
+        <p id="cite-text">Makofane, K. (Ed.). (2026). Community and connection: A study on social connection among LGBTQ+ New Yorkers. Ctrl+F on behalf of RESPND-MI. New York City. https://doi.org/10.5281/zenodo.24263493</p>
+        <button type="button" id="copy-cite">Copy citation</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<script>
+{
+  // Gathering types, MPX NYC 2022 (Table 7.1 of the report)
+  const sets = {
+    sex: [["Private home",63],["Dark room or sex party",15],["Something else",11],["Dance party",9.4],["Concert or show",1.1],["Sports game",0.3]],
+    all: [["Private home",41],["Dance party",23],["Something else",13],["Concert or show",11],["Dark room or sex party",10],["Sports game",2.3]]
+  };
+  const track = (e, p) => { if (window.mpxTrack) window.mpxTrack(e, p); };
+  const bars = document.getElementById("reader-bars");
+  const draw = k => {
+    bars.innerHTML = sets[k].map(([n, v], i) =>
+      `<div class="bar${i ? "" : " top"}"><span>${n}</span><i style="width:${v / 63 * 100}%"></i><b>${v}%</b></div>`).join("");
+  };
+  draw("sex");
+  document.querySelectorAll(".reader .tabs button").forEach(b => b.addEventListener("click", () => {
+    document.querySelectorAll(".reader .tabs button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    draw(b.dataset.set);
+    track("chart_switched", { chart: "gathering_types", view: b.dataset.set });
+  }));
+  document.getElementById("copy-cite").addEventListener("click", async ev => {
+    const btn = ev.currentTarget;
+    try { await navigator.clipboard.writeText(document.getElementById("cite-text").textContent); btn.textContent = "Copied"; }
+    catch (err) { btn.textContent = "Select the text to copy"; }
+    track("citation_copied", { format: "apa" });
+  });
+}
+</script>
+```

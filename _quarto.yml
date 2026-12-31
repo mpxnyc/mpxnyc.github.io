@@ -5,6 +5,7 @@ project:
   type: book
   resources:
     - "CNAME"
+    - "_const/images/reader/*"
   
 pdf-engine: pdflatex
 
